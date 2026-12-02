@@ -1,0 +1,187 @@
+country,continent,unemployment_pct
+Afghanistan,Asia,11.192
+Albania,Europe,12.304
+Algeria,Africa,12.112
+Angola,Africa,16.602
+Argentina,South America,9.22
+Armenia,Asia,18.966
+Australia,Oceania,5.345
+Austria,Europe,4.933
+Azerbaijan,Asia,4.9
+Bahamas,North America,10.0
+Bahrain,Asia,1.188
+Bangladesh,Asia,4.439
+Barbados,North America,8.321
+Belarus,Europe,4.763
+Belgium,Europe,5.941
+Belize,North America,9.346
+Benin,Africa,1.426
+Bhutan,Asia,3.35
+Bolivia,South America,3.519
+Bosnia and Herzegovina,Europe,18.4
+Botswana,Africa,19.665
+Brazil,South America,12.329
+Brunei,Asia,8.7
+Bulgaria,Europe,5.211
+Burkina Faso,Africa,4.695
+Burundi,Africa,1.147
+Cambodia,Asia,0.129
+Cameroon,Africa,3.608
+Canada,North America,5.837
+Cape Verde,Africa,12.17
+Central African Republic,Africa,5.825
+Chad,Africa,1.135
+Chile,South America,7.623
+China,Asia,4.31
+Colombia,South America,9.36
+Comoros,Africa,3.975
+Congo,Africa,20.84
+Costa Rica,North America,9.01
+Cote d'Ivoire,Africa,2.852
+Croatia,Europe,8.322
+Cuba,North America,1.7
+Cyprus,Europe,8.504
+Czechia,Europe,2.246
+Democratic Republic of Congo,Africa,4.632
+Denmark,Europe,5.131
+Djibouti,Africa,26.18
+Dominican Republic,North America,5.861
+East Timor,Asia,3.765
+Ecuador,South America,3.53
+Egypt,Africa,9.855
+El Salvador,North America,4.006
+Equatorial Guinea,Africa,7.818
+Eritrea,Africa,5.756
+Estonia,Europe,5.412
+Eswatini,Africa,26.471
+Ethiopia,Africa,2.811
+Fiji,Oceania,4.523
+Finland,Europe,7.361
+France,Europe,9.018
+French Polynesia,Oceania,11.599
+Gabon,Africa,20.459
+Gambia,Africa,4.055
+Georgia,Asia,12.667
+Germany,Europe,3.384
+Ghana,Africa,3.204
+Greece,Europe,19.179
+Guam,Oceania,5.45
+Guatemala,North America,2.283
+Guinea,Africa,4.835
+Guinea-Bissau,Africa,3.127
+Guyana,South America,13.627
+Haiti,North America,13.934
+Honduras,North America,5.648
+Hong Kong,Asia,2.805
+Hungary,Europe,3.667
+Iceland,Europe,2.704
+India,Asia,7.652
+Indonesia,Asia,4.387
+Iran,Asia,12.195
+Iraq,Asia,13.458
+Ireland,Europe,5.741
+Israel,Asia,3.917
+Italy,Europe,10.538
+Jamaica,North America,5.47
+Japan,Asia,2.467
+Jordan,Asia,18.257
+Kazakhstan,Asia,4.85
+Kenya,Africa,4.284
+Kuwait,Asia,2.202
+Kyrgyzstan,Asia,4.559
+Laos,Asia,2.897
+Latvia,Europe,7.412
+Lebanon,Asia,10.755
+Lesotho,Africa,16.614
+Liberia,Africa,3.058
+Libya,Africa,18.865
+Lithuania,Europe,6.147
+Luxembourg,Europe,5.589
+Macao,Asia,1.803
+Madagascar,Africa,2.303
+Malawi,Africa,5.021
+Malaysia,Asia,3.3
+Maldives,Asia,4.962
+Mali,Africa,1.62
+Malta,Europe,3.956
+Mauritania,Africa,10.411
+Mauritius,Africa,6.426
+Mexico,North America,3.275
+Moldova,Europe,1.239
+Mongolia,Asia,5.377
+Montenegro,Europe,15.19
+Morocco,Africa,9.272
+Mozambique,Africa,4.21
+Myanmar,Asia,0.767
+Namibia,Africa,19.877
+Nepal,Asia,10.593
+Netherlands,Europe,3.832
+New Caledonia,Oceania,11.702
+New Zealand,Oceania,4.335
+Nicaragua,North America,5.2
+Niger,Africa,0.536
+Nigeria,Africa,5.069
+North Korea,Asia,3.409
+North Macedonia,Europe,21.208
+Norway,Europe,3.801
+Oman,Asia,1.8
+Pakistan,Asia,4.083
+Palestine,Asia,26.256
+Panama,North America,5.161
+Papua New Guinea,Oceania,2.65
+Paraguay,South America,6.217
+Peru,South America,3.492
+Philippines,Asia,2.338
+Poland,Europe,3.835
+Portugal,Europe,6.966
+Puerto Rico,North America,9.2
+Qatar,Asia,0.11
+Romania,Europe,4.187
+Russia,Europe,4.871
+Rwanda,Africa,10.759
+Saint Lucia,North America,19.329
+Saint Vincent and the Grenadines,North America,19.005
+Samoa,Oceania,8.649
+Sao Tome and Principe,Africa,8.712
+Saudi Arabia,Asia,6.029
+Senegal,Africa,3.453
+Serbia,Europe,12.733
+Sierra Leone,Africa,3.192
+Singapore,Asia,3.613
+Slovakia,Europe,6.544
+Slovenia,Europe,5.108
+Solomon Islands,Oceania,0.722
+Somalia,Africa,18.7
+South Africa,Africa,26.906
+South Korea,Asia,3.824
+South Sudan,Africa,12.853
+Spain,Europe,15.255
+Sri Lanka,Asia,4.318
+Sudan,Africa,12.347
+Suriname,South America,7.817
+Sweden,Europe,6.365
+Switzerland,Europe,4.713
+Syria,Asia,13.505
+Tajikistan,Asia,7.028
+Tanzania,Africa,1.792
+Thailand,Asia,0.765
+Togo,Africa,2.9
+Tonga,Oceania,2.248
+Trinidad and Tobago,North America,3.497
+Tunisia,Africa,15.459
+Turkey,Asia,10.956
+Turkmenistan,Asia,4.036
+Uganda,Africa,3.249
+Ukraine,Europe,8.799
+United Arab Emirates,Asia,2.236
+United Kingdom,Europe,4.145
+United States,North America,3.896
+United States Virgin Islands,North America,11.703
+Uruguay,South America,8.336
+Uzbekistan,Asia,5.392
+Vanuatu,Oceania,5.353
+Venezuela,South America,5.468
+Vietnam,Asia,1.161
+Yemen,Asia,17.593
+Zambia,Africa,5.032
+Zimbabwe,Africa,6.788

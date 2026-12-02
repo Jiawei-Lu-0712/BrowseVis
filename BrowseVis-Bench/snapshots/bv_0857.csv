@@ -1,0 +1,13 @@
+Country Name,Country Code,Indicator Name,Indicator Code,2016
+Germany,DEU,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.730531013610999
+Germany,DEU,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,26.1732405694774
+Germany,DEU,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,62.3594067369594
+France,FRA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.33798472564444
+France,FRA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,16.9433572396904
+France,FRA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,70.602995081322
+United Kingdom,GBR,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.590496095532871
+United Kingdom,GBR,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,17.6677948178206
+United Kingdom,GBR,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,70.9168452005357
+Italy,ITA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.84915248302101
+Italy,ITA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,20.6626457226581
+Italy,ITA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,66.3771213146536

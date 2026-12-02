@@ -1,0 +1,16 @@
+Country Name,Country Code,Indicator Name,Indicator Code,2020
+China,CHN,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,7.54018198521241
+China,CHN,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,36.9115624066306
+China,CHN,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,55.5482556415912
+United States,USA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.934873150907349
+United States,USA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,17.2505706989302
+United States,USA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,76.9867058496213
+India,IND,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,18.6685376603727
+India,IND,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,25.1229058078344
+India,IND,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,47.9326881092162
+Brazil,BRA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,5.71148511499007
+Brazil,BRA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,19.5061183894885
+Brazil,BRA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,61.4484446407781
+Germany,DEU,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.728659526127881
+Germany,DEU,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,25.2353421894561
+Germany,DEU,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,63.8751333055131

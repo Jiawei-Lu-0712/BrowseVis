@@ -1,0 +1,17 @@
+Generate 3 NLQ candidates from this slot.
+
+Slot JSON:
+{slot_json}
+
+Forbidden terms (must NOT appear in any NLQ):
+{forbidden_terms_json}
+
+For each candidate, fill chart_spec and self_check.
+Set recommended_index to your best candidate (0–2).
+If the slot cannot yield a valid BrowseVis question, set reject_suggestion (e.g. "NLQ_NO_VIS_NEED") and leave candidates empty.
+
+Output ONLY valid JSON with keys: slot_id, candidates, recommended_index, reject_suggestion.
+Each candidate must have: NLQ, chart_spec, self_check.
+chart_spec must include: chart_type, x_field, y_field, color_field, title, time_filter (with start and end as JSON integers matching slot time_start and time_end), interaction (one of: none, tooltip, hover_highlight, legend_filter; default none), and show_points (boolean; default false).
+For bubble_chart also include size_field. For faceted chart types also include facet_field. These fields must come from the slot or semantic_contract; never invent a dimension.
+self_check must be a JSON object with boolean fields: has_explicit_time_range, requires_web_browsing, visualization_necessary, no_source_leak, no_forbidden_terms, interaction_stated_in_nlq (true when interaction is none, or when the NLQ explicitly states the chosen interaction).

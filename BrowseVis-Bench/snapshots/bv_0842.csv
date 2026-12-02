@@ -1,0 +1,237 @@
+country,year,life_expectancy
+Afghanistan,2022,65.617
+Albania,2022,78.7688
+Algeria,2022,76.1289
+American Samoa,2022,72.7521
+Andorra,2022,84.0164
+Angola,2022,64.2455
+Anguilla,2022,79.1194
+Antigua and Barbuda,2022,77.4833
+Argentina,2022,75.8061
+Armenia,2022,74.6333
+Aruba,2022,76.2258
+Australia,2022,82.7662
+Austria,2022,81.2959
+Azerbaijan,2022,74.125
+Bahamas,2022,74.4911
+Bahrain,2022,80.9921
+Bangladesh,2022,74.2647
+Barbados,2022,75.6761
+Belarus,2022,74.3612
+Belgium,2022,81.1589
+Belize,2022,72.1904
+Benin,2022,60.4751
+Bermuda,2022,82.0616
+Bhutan,2022,72.754
+Bolivia,2022,67.4342
+Bonaire Sint Eustatius and Saba,2022,78.1545
+Bosnia and Herzegovina,2022,76.7772
+Botswana,2022,68.7487
+Brazil,2022,74.8719
+British Virgin Islands,2022,77.177
+Brunei,2022,72.9171
+Bulgaria,2022,74.0342
+Burkina Faso,2022,60.7
+Burundi,2022,62.8819
+Cambodia,2022,70.528
+Cameroon,2022,62.4428
+Canada,2022,81.2493
+Cape Verde,2022,75.9068
+Cayman Islands,2022,79.9841
+Central African Republic,2022,18.8177
+Chad,2022,54.5275
+Chile,2022,79.1762
+China,2022,78.2021
+Colombia,2022,76.5081
+Comoros,2022,66.4806
+Congo,2022,65.0003
+Cook Islands,2022,75.0787
+Costa Rica,2022,79.3164
+Cote d'Ivoire,2022,61.5622
+Croatia,2022,78.2779
+Cuba,2022,77.6291
+Curacao,2022,76.7287
+Cyprus,2022,80.4337
+Czechia,2022,79.1648
+Democratic Republic of Congo,2022,60.9789
+Denmark,2022,81.2906
+Djibouti,2022,65.5402
+Dominica,2022,71.0806
+Dominican Republic,2022,74.2108
+East Timor,2022,67.3684
+Ecuador,2022,76.5767
+Egypt,2022,71.0097
+El Salvador,2022,71.9695
+Equatorial Guinea,2022,63.3545
+Eritrea,2022,67.7892
+Estonia,2022,78.1674
+Eswatini,2022,63.0283
+Ethiopia,2022,66.8971
+Falkland Islands,2022,79.0448
+Faroe Islands,2022,79.2637
+Fiji,2022,67.1481
+Finland,2022,81.2435
+France,2022,82.4753
+French Guiana,2022,76.7942
+French Polynesia,2022,83.8594
+Gabon,2022,67.713
+Gambia,2022,64.859
+Georgia,2022,74.1409
+Germany,2022,80.5796
+Ghana,2022,65.246
+Gibraltar,2022,83.5167
+Greece,2022,79.9441
+Greenland,2022,70.0519
+Grenada,2022,75.1508
+Guadeloupe,2022,80.9054
+Guam,2022,77.1015
+Guatemala,2022,71.2064
+Guernsey,2022,83.108
+Guinea,2022,60.4316
+Guinea-Bissau,2022,63.6045
+Guyana,2022,69.8885
+Haiti,2022,63.9483
+Honduras,2022,72.7151
+Hong Kong,2022,83.4853
+Hungary,2022,76.2118
+Iceland,2022,81.5877
+India,2022,71.6984
+Indonesia,2022,70.9246
+Iran,2022,76.7993
+Iraq,2022,72.0371
+Ireland,2022,82.0505
+Isle of Man,2022,80.9561
+Israel,2022,82.8145
+Italy,2022,82.052
+Jamaica,2022,71.4809
+Japan,2022,84.0541
+Jersey,2022,79.7257
+Jordan,2022,77.088
+Kazakhstan,2022,73.5028
+Kenya,2022,63.5491
+Kiribati,2022,66.2687
+Kuwait,2022,78.7881
+Kyrgyzstan,2022,71.487
+Laos,2022,68.7152
+Latvia,2022,74.8706
+Lebanon,2022,78.0029
+Lesotho,2022,56.8119
+Liberia,2022,61.9342
+Libya,2022,74.4615
+Liechtenstein,2022,83.4054
+Lithuania,2022,74.696
+Luxembourg,2022,82.2007
+Macao,2022,82.1025
+Madagascar,2022,63.0677
+Malawi,2022,66.037
+Malaysia,2022,75.4442
+Maldives,2022,80.7595
+Mali,2022,60.0347
+Malta,2022,82.2496
+Marshall Islands,2022,66.7245
+Martinique,2022,80.8364
+Mauritania,2022,68.2807
+Mauritius,2022,73.5445
+Mayotte,2022,75.1273
+Mexico,2022,73.9731
+Micronesia (country),2022,66.9606
+Moldova,2022,71.5465
+Monaco,2022,85.7464
+Mongolia,2022,71.5049
+Montenegro,2022,75.9214
+Montserrat,2022,76.0377
+Morocco,2022,75.1614
+Mozambique,2022,63.0115
+Myanmar,2022,66.5058
+Namibia,2022,64.1903
+Nauru,2022,61.9304
+Nepal,2022,70.0869
+Netherlands,2022,81.9121
+New Caledonia,2022,77.6983
+New Zealand,2022,81.0061
+Nicaragua,2022,74.4626
+Niger,2022,60.3981
+Nigeria,2022,54.079
+Niue,2022,69.8182
+North Korea,2022,73.6411
+North Macedonia,2022,76.6455
+Northern Mariana Islands,2022,78.5312
+Norway,2022,82.6309
+Oman,2022,77.9106
+Pakistan,2022,67.4167
+Palau,2022,68.9222
+Palestine,2022,76.6624
+Panama,2022,79.3241
+Papua New Guinea,2022,65.2736
+Paraguay,2022,72.3185
+Peru,2022,76.834
+Philippines,2022,69.4723
+Poland,2022,77.9229
+Portugal,2022,81.1936
+Puerto Rico,2022,79.4269
+Qatar,2022,81.8566
+Reunion,2022,81.5
+Romania,2022,75.2614
+Russia,2022,72.5174
+Rwanda,2022,67.528
+Saint Barthelemy,2022,84.2805
+Saint Helena,2022,76.7352
+Saint Kitts and Nevis,2022,70.3131
+Saint Lucia,2022,72.6699
+Saint Martin (French part),2022,80.2355
+Saint Pierre and Miquelon,2022,76.6987
+Saint Vincent and the Grenadines,2022,71.1906
+Samoa,2022,71.5503
+San Marino,2022,85.7082
+Sao Tome and Principe,2022,69.2368
+Saudi Arabia,2022,77.3098
+Senegal,2022,67.7884
+Serbia,2022,75.4778
+Seychelles,2022,71.2481
+Sierra Leone,2022,61.2748
+Singapore,2022,82.9211
+Sint Maarten (Dutch part),2022,76.1804
+Slovakia,2022,77.0356
+Slovenia,2022,80.7933
+Solomon Islands,2022,70.4086
+Somalia,2022,53.9315
+South Africa,2022,65.4536
+South Korea,2022,82.727
+South Sudan,2022,57.2026
+Spain,2022,82.3661
+Sri Lanka,2022,77.2996
+Sudan,2022,65.695
+Suriname,2022,73.2538
+Sweden,2022,83.046
+Switzerland,2022,83.2003
+Syria,2022,72.7898
+Taiwan,2022,80.1569
+Tajikistan,2022,71.5624
+Tanzania,2022,66.8786
+Thailand,2022,75.2913
+Togo,2022,62.2898
+Tokelau,2022,76.887
+Tonga,2022,72.6353
+Trinidad and Tobago,2022,73.3308
+Tunisia,2022,76.0505
+Turkey,2022,77.5913
+Turkmenistan,2022,69.9133
+Turks and Caicos Islands,2022,77.9176
+Tuvalu,2022,66.8516
+Uganda,2022,67.6747
+Ukraine,2022,72.6582
+United Arab Emirates,2022,80.4868
+United Kingdom,2022,81.0744
+United States,2022,77.9789
+United States Virgin Islands,2022,75.0449
+Uruguay,2022,76.4682
+Uzbekistan,2022,72.1465
+Vanuatu,2022,71.3016
+Vatican,2022,83.3354
+Venezuela,2022,72.5656
+Vietnam,2022,74.5025
+Wallis and Futuna,2022,78.5005
+Western Sahara,2022,71.1432
+Yemen,2022,67.9517
+Zambia,2022,65.2791
+Zimbabwe,2022,62.3601

@@ -1,0 +1,13 @@
+providers:
+  openai_proxy:
+    base_url: xxxxxx
+    api_key: xxxxxx
+    timeout_sec: 120
+    max_retries: 3
+    retry_backoff_sec: 2.0
+  deepseek:
+    base_url: 
+    api_key: 
+    timeout_sec: 120
+    max_retries: 3
+    retry_backoff_sec: 2.0

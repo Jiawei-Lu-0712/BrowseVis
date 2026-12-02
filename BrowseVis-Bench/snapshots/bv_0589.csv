@@ -1,0 +1,77 @@
+country,year,renewable_share_pct
+Argentina,2018,10.5
+Argentina,2019,10.7
+Argentina,2020,9.8
+Argentina,2021,9.2
+Australia,2018,9.8
+Australia,2019,10.3
+Australia,2020,11.2
+Australia,2021,12.3
+Brazil,2018,46.9
+Brazil,2019,47.5
+Brazil,2020,50.0
+Brazil,2021,46.5
+Canada,2018,22.3
+Canada,2019,22.4
+Canada,2020,23.9
+Canada,2021,23.8
+China,2018,13.5
+China,2019,14.3
+China,2020,14.9
+China,2021,15.2
+France,2018,15.2
+France,2019,15.5
+France,2020,16.8
+France,2021,16.2
+Germany,2018,16.0
+Germany,2019,17.1
+Germany,2020,18.5
+Germany,2021,17.6
+India,2018,32.9
+India,2019,33.5
+India,2020,36.1
+India,2021,34.9
+Indonesia,2018,22.0
+Indonesia,2019,19.8
+Indonesia,2020,21.9
+Indonesia,2021,20.2
+Italy,2018,17.1
+Italy,2019,17.3
+Italy,2020,18.7
+Italy,2021,17.5
+Japan,2018,7.3
+Japan,2019,7.8
+Japan,2020,8.5
+Japan,2021,8.8
+"Korea, Rep.",2018,3.2
+"Korea, Rep.",2019,3.2
+"Korea, Rep.",2020,3.6
+"Korea, Rep.",2021,3.6
+Mexico,2018,10.3
+Mexico,2019,10.3
+Mexico,2020,12.3
+Mexico,2021,13.0
+Russian Federation,2018,3.2
+Russian Federation,2019,3.2
+Russian Federation,2020,3.7
+Russian Federation,2021,3.5
+Saudi Arabia,2018,0.0
+Saudi Arabia,2019,0.0
+Saudi Arabia,2020,0.1
+Saudi Arabia,2021,0.1
+South Africa,2018,8.0
+South Africa,2019,8.7
+South Africa,2020,9.8
+South Africa,2021,9.7
+Turkiye,2018,11.8
+Turkiye,2019,14.1
+Turkiye,2020,13.7
+Turkiye,2021,12.0
+United Kingdom,2018,10.2
+United Kingdom,2019,11.4
+United Kingdom,2020,13.6
+United Kingdom,2021,12.2
+United States,2018,9.9
+United States,2019,10.2
+United States,2020,11.0
+United States,2021,10.9

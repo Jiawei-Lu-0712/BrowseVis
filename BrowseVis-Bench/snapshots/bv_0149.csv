@@ -1,0 +1,13 @@
+entity,membership_status,membership
+India,Member,1
+China,Member,1
+United States,Member,1
+Indonesia,Member,1
+Pakistan,Non-member,0
+Nigeria,Non-member,0
+Brazil,Member,1
+Bangladesh,Non-member,0
+Russia,Member,1
+Mexico,Member,1
+Ethiopia,Non-member,0
+Japan,Member,1

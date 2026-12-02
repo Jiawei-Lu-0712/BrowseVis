@@ -1,0 +1,198 @@
+country,continent,income_group,gdp_pc_ppp
+Afghanistan,Asia,Low income,2848.58606111495
+Albania,Europe,Upper middle income,11829.0042369631
+Algeria,Africa,Upper middle income,14496.4211312996
+Andorra,Europe,High income,58285.0577756981
+Angola,Africa,Lower middle income,11074.0723813984
+Antigua and Barbuda,North America,High income,25826.6086383235
+Argentina,South America,Upper middle income,28056.2570212342
+Armenia,Asia,Upper middle income,10438.5641904169
+Aruba,North America,High income,34037.5423205595
+Australia,Oceania,High income,52739.2681556133
+Austria,Europe,High income,59730.4673903053
+Azerbaijan,Asia,Upper middle income,19925.3900662137
+Bahamas,North America,High income,32711.4592459383
+Bahrain,Asia,High income,50704.8479679819
+Bangladesh,Asia,Lower middle income,4125.46390163202
+Barbados,North America,High income,20464.7939658776
+Belarus,Europe,Upper middle income,24012.6133040213
+Belgium,Europe,High income,56240.2030936241
+Belize,North America,Upper middle income,11913.6635959061
+Benin,Africa,Lower middle income,2733.57399641151
+Bermuda,North America,High income,105973.358845444
+Bhutan,Asia,Lower middle income,9985.28455483655
+Bolivia,South America,Lower middle income,9230.3980801466
+Bosnia and Herzegovina,Europe,Upper middle income,12142.8616958168
+Botswana,Africa,Upper middle income,14545.0198074427
+Brazil,South America,Upper middle income,18062.1581103659
+Brunei,Asia,High income,88586.5133683924
+Bulgaria,Europe,High income,21724.2863457596
+Burkina Faso,Africa,Low income,1873.97146230828
+Burundi,Africa,Low income,988.018678716302
+Cambodia,Asia,Lower middle income,3711.53750580157
+Cameroon,Africa,Lower middle income,4286.58302947378
+Canada,North America,High income,52558.4200617806
+Cape Verde,Africa,Upper middle income,7072.12150207342
+Cayman Islands,North America,High income,76294.7650038522
+Central African Republic,Africa,Low income,1479.41367757692
+Chad,Africa,Low income,2717.40540181819
+Chile,South America,High income,24122.4787924386
+China,Asia,Upper middle income,10476.1525652407
+Colombia,South America,Upper middle income,14037.0642668639
+Comoros,Africa,Lower middle income,3226.63502045267
+Congo,Africa,Lower middle income,8583.66179834288
+Costa Rica,North America,High income,18670.1678827387
+Cote d'Ivoire,Africa,Lower middle income,4338.68457800736
+Croatia,Europe,High income,28701.8754573033
+Curacao,North America,High income,33004.5542873273
+Cyprus,Europe,High income,42102.28125
+Czechia,Europe,High income,39097.3886218756
+Democratic Republic of Congo,Africa,Low income,1166.98306581442
+Denmark,Europe,High income,59856.3490860003
+Dominica,North America,Upper middle income,17516.7879573152
+Dominican Republic,North America,Upper middle income,14975.0010126958
+East Timor,Asia,Lower middle income,4047.24940614314
+Ecuador,South America,Upper middle income,11665.6978598204
+Egypt,Africa,Lower middle income,13128.9878334831
+El Salvador,North America,Upper middle income,8648.92982717672
+Equatorial Guinea,Africa,Upper middle income,33668.8740654852
+Estonia,Europe,High income,30067.501040775
+Eswatini,Africa,Lower middle income,8245.64153332215
+Ethiopia,Africa,Low income,1381.19044650715
+Faroe Islands,Europe,High income,51480.252003895
+Fiji,Oceania,Upper middle income,9784.30360030575
+Finland,Europe,High income,54017.9458623339
+France,Europe,High income,49130.422942344
+Gabon,Africa,Upper middle income,18530.5760935497
+Gambia,Africa,Low income,2824.21259222517
+Georgia,Asia,Upper middle income,11294.3685917112
+Germany,Europe,High income,54826.255453315
+Ghana,Africa,Lower middle income,4495.68916584106
+Greece,Europe,High income,37566.7483686263
+Greenland,North America,High income,61863.2826915137
+Grenada,North America,Upper middle income,13354.9085012616
+Guatemala,North America,Upper middle income,9825.022234198
+Guinea,Africa,Lower middle income,2594.83050344245
+Guinea-Bissau,Africa,Low income,2164.26823755351
+Guyana,South America,High income,10374.3947557656
+Haiti,North America,Lower middle income,3176.50949040109
+Honduras,North America,Lower middle income,5396.07227927744
+Hong Kong,Asia,High income,56355.409086809
+Hungary,Europe,High income,27801.833816111
+Iceland,Europe,High income,57225.1024282006
+India,Asia,Lower middle income,4913.87639723705
+Indonesia,Asia,Upper middle income,8848.22473702066
+Iran,Asia,Upper middle income,15729.9131707266
+Iraq,Asia,Upper middle income,11816.8410150233
+Ireland,Europe,High income,59107.4220740498
+Israel,Asia,High income,37686.3420833543
+Italy,Europe,High income,49301.6959141674
+Jamaica,North America,Upper middle income,9805.90172806302
+Japan,Asia,High income,41647.0458542008
+Jordan,Asia,Upper middle income,11942.572010796
+Kazakhstan,Asia,Upper middle income,26374.8407672795
+Kenya,Africa,Lower middle income,4211.52462957784
+Kiribati,Oceania,Lower middle income,2119.91176706204
+Kuwait,Asia,High income,62956.2152904125
+Kyrgyzstan,Asia,Lower middle income,4876.47964886483
+Laos,Asia,Lower middle income,4946.10563678173
+Latvia,Europe,High income,24119.7307848939
+Lebanon,Asia,Lower middle income,17390.7584012958
+Lesotho,Africa,Lower middle income,2651.37804898226
+Liberia,Africa,Low income,1538.85083488512
+Libya,Africa,Upper middle income,21115.5259846154
+Lithuania,Europe,High income,26897.7243702338
+Luxembourg,Europe,High income,131434.360018803
+Macao,Asia,High income,130758.2806979
+Madagascar,Africa,Low income,1635.24511473059
+Malawi,Africa,Low income,1504.37514113215
+Malaysia,Asia,Upper middle income,23307.9698543785
+Maldives,Asia,Upper middle income,16730.0144200167
+Mali,Africa,Low income,2632.2646821909
+Malta,Europe,High income,37528.7341525511
+Marshall Islands,Oceania,Upper middle income,4269.9054604506
+Mauritania,Africa,Lower middle income,5605.76388862715
+Mauritius,Africa,Upper middle income,18925.5713852829
+Mexico,North America,Upper middle income,20058.3854882301
+Micronesia (country),Oceania,Upper middle income,3780.25132792653
+Moldova,Europe,Upper middle income,9649.9509930271
+Mongolia,Asia,Upper middle income,9507.118823625
+Montenegro,Europe,Upper middle income,19476.1626179487
+Morocco,Africa,Lower middle income,7210.63671875
+Mozambique,Africa,Low income,1224.23020471309
+Myanmar,Asia,Lower middle income,3893.79030665874
+Namibia,Africa,Lower middle income,10614.6201576671
+Nauru,Oceania,High income,6909.24218919312
+Nepal,Asia,Lower middle income,3085.31407004502
+Netherlands,Europe,High income,61518.5768954231
+New Zealand,Oceania,High income,41395.370375582
+Nicaragua,North America,Lower middle income,5701.12754906379
+Niger,Africa,Low income,1344.4988701596
+Nigeria,Africa,Lower middle income,7962.63957281031
+North Macedonia,Europe,Upper middle income,16731.0901838425
+Norway,Europe,High income,84604.5143891947
+Oman,Asia,High income,48191.6145135737
+Pakistan,Asia,Lower middle income,4228.7817715945
+Palau,Oceania,High income,16313.4287679398
+Palestine,Asia,Lower middle income,5432.24363072522
+Panama,North America,High income,22739.1194141341
+Papua New Guinea,Oceania,Lower middle income,3579.63000710983
+Paraguay,South America,Upper middle income,12736.9672867807
+Peru,South America,Upper middle income,12057.3912963716
+Philippines,Asia,Upper middle income,6273.03927731515
+Poland,Europe,High income,27112.1333797381
+Portugal,Europe,High income,36703.1141882825
+Puerto Rico,North America,High income,40777.6892825687
+Qatar,Asia,High income,132502.281828313
+Romania,Europe,High income,24902.9044891466
+Russia,Europe,High income,33063.5859375
+Rwanda,Africa,Low income,1846.86326840066
+Saint Kitts and Nevis,North America,High income,24997.5672513428
+Saint Lucia,North America,Upper middle income,20648.7861045765
+Saint Vincent and the Grenadines,North America,Upper middle income,13175.7230154228
+Samoa,Oceania,Upper middle income,6428.13508590333
+San Marino,Europe,High income,68669.2549485757
+Sao Tome and Principe,Africa,Lower middle income,4882.04796466341
+Saudi Arabia,Asia,High income,54911.547517012
+Senegal,Africa,Lower middle income,3403.56707166762
+Serbia,Europe,Upper middle income,17841.4312599018
+Seychelles,Africa,High income,21708.7554506566
+Sierra Leone,Africa,Low income,2459.76814343236
+Singapore,Asia,High income,96280.0168756448
+Sint Maarten (Dutch part),North America,High income,52140.59965779
+Slovakia,Europe,High income,29745.9196662166
+Slovenia,Europe,High income,38063.314683572
+Solomon Islands,Oceania,Lower middle income,2682.62900140516
+Somalia,Africa,Low income,995.225555512017
+South Africa,Africa,Upper middle income,14164.9958363115
+South Korea,Asia,High income,39574.0500732947
+Spain,Europe,High income,42695.5274189933
+Sri Lanka,Asia,Upper middle income,9832.18622335265
+Sudan,Africa,Low income,4219.8369140625
+Suriname,South America,Upper middle income,22772.4754543689
+Sweden,Europe,High income,55520.4324178534
+Switzerland,Europe,High income,76308.8064520802
+Syria,Asia,Low income,9749.57445219825
+Tajikistan,Asia,Lower middle income,2449.27358745359
+Tanzania,Africa,Lower middle income,2654.80346679688
+Thailand,Asia,Upper middle income,16732.187029014
+Togo,Africa,Lower middle income,2181.59889262038
+Tonga,Oceania,Upper middle income,5489.45367019062
+Trinidad and Tobago,North America,High income,35145.1253639062
+Tunisia,Africa,Lower middle income,12458.2710366551
+Turkey,Asia,Upper middle income,19897.4464836887
+Turkmenistan,Asia,Upper middle income,8758.89686680508
+Turks and Caicos Islands,North America,High income,17000.2227766463
+Tuvalu,Oceania,Upper middle income,3664.45034598789
+Uganda,Africa,Low income,2244.60595194584
+Ukraine,Europe,Upper middle income,16811.794921875
+United Arab Emirates,Asia,High income,70913.7569272495
+United Kingdom,Europe,High income,47682.6525150443
+United States,North America,High income,59797.0736545937
+United States Virgin Islands,North America,High income,59272.2456856343
+Uruguay,South America,High income,24879.8256003219
+Uzbekistan,Asia,Lower middle income,5794.98037704358
+Vanuatu,Oceania,Lower middle income,3825.75653571613
+Vietnam,Asia,Upper middle income,7274.73310698016
+Zambia,Africa,Lower middle income,3266.50749293828
+Zimbabwe,Africa,Lower middle income,3885.41061373756

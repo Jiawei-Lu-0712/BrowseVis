@@ -1,0 +1,6 @@
+Generate gold_code for this anchored item.
+
+Input JSON:
+{input_json}
+
+Return ONLY the output JSON described in the system message.

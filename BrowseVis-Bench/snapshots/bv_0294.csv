@@ -1,0 +1,216 @@
+country,continent,life_exp
+Afghanistan,Asia,59.708
+Albania,Europe,78.248
+Algeria,Africa,73.618
+American Samoa,Oceania,72.43
+Andorra,Europe,83.855
+Angola,Africa,55.281
+Antigua and Barbuda,North America,76.075
+Argentina,South America,75.428
+Armenia,Asia,73.0731707317073
+Aruba,North America,73.783
+Australia,Oceania,81.3951219512195
+Austria,Europe,80.4317073170732
+Azerbaijan,Asia,69.355
+Bahamas,North America,73.445
+Bahrain,Asia,77.457
+Bangladesh,Asia,67.047
+Barbados,North America,75.3
+Belarus,Europe,70.4560975609756
+Belgium,Europe,79.6804878048781
+Belize,North America,70.665
+Benin,Africa,58.099
+Bermuda,North America,79.101
+Bhutan,Asia,67.733
+Bolivia,South America,65.299
+Bosnia and Herzegovina,Europe,76.3
+Botswana,Africa,57.661
+Brazil,South America,73.111
+British Virgin Islands,North America,76.07
+Brunei,Asia,74.814
+Bulgaria,Europe,72.9634146341463
+Burkina Faso,Africa,55.199
+Burundi,Africa,55.581
+Cambodia,Asia,66.147
+Cameroon,Africa,56.116
+Canada,North America,80.7246341463415
+Cape Verde,Africa,71.888
+Cayman Islands,North America,75.386
+Central African Republic,Africa,49.873
+Chad,Africa,49.503
+Chile,South America,78.752
+China,Asia,74.833
+Colombia,South America,74.206
+Comoros,Africa,61.955
+Congo,Africa,60.79
+Costa Rica,North America,79.18
+Cote d'Ivoire,Africa,54.179
+Croatia,Europe,75.9121951219512
+Cuba,North America,77.589
+Curacao,North America,74.314
+Cyprus,Europe,79.906
+Czechia,Europe,76.9756097560976
+Democratic Republic of Congo,Africa,55.388
+Denmark,Europe,78.4463414634146
+Djibouti,Africa,59.815
+Dominica,North America,71.945
+Dominican Republic,North America,71.331
+East Timor,Asia,62.858
+Ecuador,South America,74.709
+Egypt,Africa,68.761
+El Salvador,North America,70.138
+Equatorial Guinea,Africa,57.384
+Eritrea,Africa,62.422
+Estonia,Europe,73.7707317073171
+Eswatini,Africa,45.853
+Ethiopia,Africa,57.733
+Faroe Islands,Europe,80.1460804878049
+Fiji,Oceania,66.32
+Finland,Europe,79.5682926829268
+France,Europe,81.2146341463415
+French Polynesia,Oceania,80.587
+Gabon,Africa,64.011
+Gambia,Africa,60.473
+Georgia,Asia,70.949
+Germany,Europe,79.7365853658537
+Ghana,Africa,60.578
+Gibraltar,Europe,81.541
+Greece,Europe,79.9390243902439
+Greenland,North America,68.5660975609756
+Grenada,North America,74.374
+Guam,Oceania,76.233
+Guatemala,North America,69.493
+Guinea,Africa,55.703
+Guinea-Bissau,Africa,55.3
+Guyana,South America,65.721
+Haiti,North America,61.28
+Honduras,North America,69.657
+Hong Kong,Asia,82.3404878048781
+Hungary,Europe,73.7024390243903
+Iceland,Europe,81.609756097561
+India,Asia,66.247
+Indonesia,Asia,68.085
+Iran,Asia,73.683
+Iraq,Asia,66.465
+Ireland,Europe,80.0951219512195
+Isle of Man,Europe,78.899
+Israel,Asia,80.9512195121951
+Italy,Europe,81.4853658536585
+Jamaica,North America,71.502
+Japan,Asia,82.5875609756098
+Jordan,Asia,73.563
+Kazakhstan,Asia,66.759
+Kenya,Africa,59.955
+Kiribati,Oceania,65.746
+Kuwait,Asia,77.1890487804878
+Kyrgyzstan,Asia,68.4512195121951
+Laos,Asia,62.248
+Latvia,Europe,72.419512195122
+Lebanon,Asia,76.956
+Lesotho,Africa,44.304
+Liberia,Africa,58.675
+Libya,Africa,71.936
+Liechtenstein,Europe,82.6829268292683
+Lithuania,Europe,71.8121951219512
+Luxembourg,Europe,80.5390243902439
+Macao,Asia,82.0268292682927
+Madagascar,Africa,61.992
+Malawi,Africa,55.715
+Malaysia,Asia,75.151
+Maldives,Asia,75.999
+Mali,Africa,55.187
+Malta,Europe,79.6365853658537
+Marshall Islands,Oceania,64.3
+Mauritania,Africa,65.233
+Mauritius,Africa,72.5707317073171
+Mexico,North America,73.695
+Micronesia (country),Oceania,64.849
+Moldova,Europe,69.0
+Monaco,Europe,83.827
+Mongolia,Asia,67.2460975609756
+Montenegro,Europe,75.1365853658537
+Morocco,Africa,70.051
+Mozambique,Africa,53.799
+Myanmar,Asia,56.364
+Namibia,Africa,54.74
+Nauru,Oceania,59.675
+Nepal,Asia,66.442
+Netherlands,Europe,80.2512195121951
+New Caledonia,Oceania,75.398
+New Zealand,Oceania,80.3512195121951
+Nicaragua,North America,71.404
+Niger,Africa,55.852
+Nigeria,Africa,50.748
+North Korea,Asia,69.303
+North Macedonia,Europe,74.4
+Northern Mariana Islands,Oceania,77.938
+Norway,Europe,80.5926829268293
+Oman,Asia,76.124
+Pakistan,Asia,64.002
+Palau,Oceania,67.562
+Palestine,Asia,72.204
+Panama,North America,75.937
+Papua New Guinea,Oceania,62.511
+Paraguay,South America,72.047
+Peru,South America,72.743
+Philippines,Asia,68.643
+Poland,Europe,75.5439024390244
+Portugal,Europe,78.5243902439025
+Puerto Rico,North America,78.111
+Qatar,Asia,78.262
+Romania,Europe,72.5658536585366
+Russia,Europe,67.9492682926829
+Rwanda,Africa,60.641
+Saint Kitts and Nevis,North America,71.479
+Saint Lucia,North America,72.963
+Saint Martin (French part),North America,78.326
+Saint Vincent and the Grenadines,North America,70.611
+Samoa,Oceania,71.531
+San Marino,Europe,82.894
+Sao Tome and Principe,Africa,63.448
+Saudi Arabia,Asia,75.301
+Senegal,Africa,63.201
+Serbia,Europe,73.8853658536585
+Seychelles,Africa,73.1634146341463
+Sierra Leone,Africa,50.693
+Singapore,Asia,80.790243902439
+Sint Maarten (Dutch part),North America,74.852
+Slovakia,Europe,74.7048780487805
+Slovenia,Europe,78.7658536585366
+Solomon Islands,Oceania,68.336
+Somalia,Africa,51.456
+South Africa,Africa,55.982
+South Korea,Asia,79.5170731707317
+South Sudan,Africa,56.28
+Spain,Europe,81.1756097560976
+Sri Lanka,Asia,72.556
+Sudan,Africa,61.261
+Suriname,South America,68.873
+Sweden,Europe,81.1
+Switzerland,Europe,81.9926829268293
+Syria,Asia,73.368
+Tajikistan,Asia,67.924
+Tanzania,Africa,59.896
+Thailand,Asia,74.221
+Togo,Africa,56.663
+Tonga,Oceania,71.041
+Trinidad and Tobago,North America,71.117
+Tunisia,Africa,74.192
+Turkey,Asia,74.38
+Turkmenistan,Asia,67.584
+Turks and Caicos Islands,North America,76.084
+Tuvalu,Oceania,64.516
+Uganda,Africa,58.253
+Ukraine,Europe,68.262
+United Arab Emirates,Asia,81.591
+United Kingdom,Europe,79.6
+United States,North America,78.0390243902439
+United States Virgin Islands,North America,77.1634146341463
+Uruguay,South America,76.275
+Uzbekistan,Asia,69.035
+Vanuatu,Oceania,69.302
+Venezuela,South America,72.578
+Vietnam,Asia,73.455
+Yemen,Asia,66.609
+Zambia,Africa,54.835
+Zimbabwe,Africa,48.456

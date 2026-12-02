@@ -1,0 +1,515 @@
+# Seven authoritative web domains: World Bank, OECD, IMF, Eurostat, FRED, OWID, Wikipedia.
+- id: eurostat_unemployment
+  domain: ec.europa.eu
+  preferred_domains:
+  - ec.europa.eu
+  format: csv_api
+  mine_adapter: eurostat_tsv
+  categories:
+  - trend
+  - comparison
+  - distribution
+  difficulty_range:
+  - easy
+  sample_urls:
+  - https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table
+  metric_keywords:
+  - unemployment rate
+- id: fred_us_macro
+  domain: fred.stlouisfed.org
+  preferred_domains:
+  - fred.stlouisfed.org
+  format: csv_api
+  mine_adapter: fred_csv
+  categories:
+  - trend
+  difficulty_range:
+  - easy
+  sample_urls:
+  - https://fred.stlouisfed.org/series/UNRATE
+  - https://fred.stlouisfed.org/series/CIVPART
+  - https://fred.stlouisfed.org/series/PAYEMS
+  - https://fred.stlouisfed.org/series/CPIAUCSL
+  - https://fred.stlouisfed.org/series/GDP
+  - https://fred.stlouisfed.org/series/FEDFUNDS
+  metric_keywords:
+  - unemployment rate US
+  - labor force participation
+  - nonfarm payrolls
+  - CPI
+  - GDP
+  - federal funds rate
+- id: imf_weo_gdp_growth
+  domain: www.imf.org
+  preferred_domains:
+  - www.imf.org
+  format: csv_api
+  mine_adapter: imf_datamapper
+  categories:
+  - trend
+  - comparison
+  - distribution
+  difficulty_range:
+  - medium
+  sample_urls:
+  - https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH?periods=2020
+  - https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH?periods=2022
+  metric_keywords:
+  - GDP growth IMF WEO
+- id: oecd_unemployment
+  domain: sdmx.oecd.org
+  preferred_domains:
+  - sdmx.oecd.org
+  format: csv_api
+  mine_adapter: oecd_sdmx
+  categories:
+  - trend
+  - comparison
+  - distribution
+  difficulty_range:
+  - medium
+  sample_urls:
+  - https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/all?format=csvfilewithlabels&dimensionAtObservation=AllDimensions&detail=DataOnly&startPeriod=2020&endPeriod=2020
+  - https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/all?format=csvfilewithlabels&dimensionAtObservation=AllDimensions&detail=DataOnly&startPeriod=2022&endPeriod=2022
+  metric_keywords:
+  - unemployment rate OECD
+- id: owid_continents
+  domain: ourworldindata.org
+  preferred_domains:
+  - ourworldindata.org
+  role: entity_list
+  format: csv_download
+  mine_adapter: owid_csv
+  categories:
+  - distribution
+  - relationship
+  difficulty_range:
+  - medium
+  sample_urls:
+  - https://ourworldindata.org/grapher/continents-according-to-our-world-in-data
+  metric_keywords:
+  - continents
+- id: owid_energy
+  domain: ourworldindata.org
+  preferred_domains:
+  - ourworldindata.org
+  - catalog.ourworldindata.org
+  format: csv_download
+  mine_adapter: owid_csv
+  categories:
+  - trend
+  - relationship
+  - composition
+  - distribution
+  difficulty_range:
+  - medium
+  - hard
+  sample_urls:
+  - https://ourworldindata.org/grapher/renewable-share-energy
+  - https://ourworldindata.org/grapher/share-electricity-renewables
+  - https://ourworldindata.org/grapher/share-electricity-renewables.csv
+  - https://ourworldindata.org/grapher/co2-emissions-per-capita.csv
+  - https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv
+  metric_keywords:
+  - renewable energy share
+  - electricity from renewables
+  - CO2 emissions per capita
+- id: owid_life_expectancy
+  domain: ourworldindata.org
+  preferred_domains:
+  - ourworldindata.org
+  format: csv_download
+  mine_adapter: owid_csv
+  categories:
+  - trend
+  - comparison
+  - distribution
+  difficulty_range:
+  - easy
+  - medium
+  sample_urls:
+  - https://ourworldindata.org/grapher/life-expectancy.csv
+  metric_keywords:
+  - life expectancy
+- id: owid_population
+  domain: ourworldindata.org
+  preferred_domains:
+  - ourworldindata.org
+  format: csv_download
+  mine_adapter: owid_csv
+  categories:
+  - trend
+  - comparison
+  - distribution
+  difficulty_range:
+  - easy
+  - medium
+  sample_urls:
+  - https://ourworldindata.org/grapher/population
+  - https://ourworldindata.org/grapher/population.csv
+  - https://ourworldindata.org/grapher
+  metric_keywords:
+  - population
+- id: wb_co2_pc
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5
+  metric_keywords:
+  - CO2 emissions per capita
+- id: wb_country_groups
+  domain: datahelpdesk.worldbank.org
+  preferred_domains:
+  - datahelpdesk.worldbank.org
+  role: entity_list
+  format: html
+  mine_adapter: wb_html
+  categories:
+  - distribution
+  difficulty_range:
+  - medium
+  sample_urls:
+  - https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups
+  metric_keywords:
+  - country and lending groups
+- id: wb_employment_composition
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - composition
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS
+  - https://data.worldbank.org/indicator/SL.IND.EMPL.ZS
+  - https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS
+  metric_keywords:
+  - employment by sector
+  composition_groups:
+    employment_sector_share:
+    - - SL.AGR.EMPL.ZS
+      - Agriculture
+    - - SL.IND.EMPL.ZS
+      - Industry
+    - - SL.SRV.EMPL.ZS
+      - Services
+- id: wb_fertility
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+  metric_keywords:
+  - fertility rate
+- id: wb_gdp_composition
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - composition
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+  - https://data.worldbank.org/indicator/NV.IND.TOTL.ZS
+  - https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+  metric_keywords:
+  - GDP sector composition
+  composition_groups:
+    gdp_sector_share:
+    - - NV.AGR.TOTL.ZS
+      - Agriculture
+    - - NV.IND.TOTL.ZS
+      - Industry
+    - - NV.SRV.TOTL.ZS
+      - Services
+- id: wb_gdp_growth
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  difficulty_range:
+  - easy
+  - medium
+  sample_urls:
+  - https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+  metric_keywords:
+  - GDP growth
+- id: wb_gdp_pc
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  candidate_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - trend
+  - comparison
+  - distribution
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD
+  - https://data.worldbank.org/indicator/NY.GDP.PCAP.KD
+  metric_keywords:
+  - GDP per capita PPP
+  - GDP per capita constant USD
+- id: wb_health_exp
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS
+  metric_keywords:
+  - health expenditure
+- id: wb_inflation
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  difficulty_range:
+  - easy
+  - medium
+  sample_urls:
+  - https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG
+  metric_keywords:
+  - inflation consumer prices
+- id: wb_internet_users
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/IT.NET.USER.ZS
+  metric_keywords:
+  - internet users
+- id: wb_life_expectancy
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  candidate_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - relationship
+  - comparison
+  - trend
+  - distribution
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+  metric_keywords:
+  - life expectancy at birth
+  - life expectancy
+- id: wb_population
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - comparison
+  - distribution
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  sample_urls:
+  - https://data.worldbank.org/indicator/SP.POP.TOTL
+  metric_keywords:
+  - population
+- id: wb_population_age
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - composition
+  - distribution
+  difficulty_range:
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+  - https://data.worldbank.org/indicator/SP.POP.1564.TO.ZS
+  - https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+  metric_keywords:
+  - population by age group
+  composition_groups:
+    age_structure:
+    - - SP.POP.0014.TO.ZS
+      - Age 0-14
+    - - SP.POP.1564.TO.ZS
+      - Age 15-64
+    - - SP.POP.65UP.TO.ZS
+      - Age 65+
+- id: wb_renewable_share
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - trend
+  - composition
+  - distribution
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
+  metric_keywords:
+  - renewable energy share
+- id: wb_under5_mortality
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  difficulty_range:
+  - easy
+  - medium
+  sample_urls:
+  - https://data.worldbank.org/indicator/SH.DYN.MORT
+  metric_keywords:
+  - under-five mortality rate
+- id: wb_unemployment
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - trend
+  - distribution
+  difficulty_range:
+  - easy
+  - medium
+  sample_urls:
+  - https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
+  metric_keywords:
+  - unemployment rate
+- id: wb_urban_pop
+  domain: data.worldbank.org
+  preferred_domains:
+  - data.worldbank.org
+  format: csv_api
+  mine_adapter: wb_csv
+  categories:
+  - distribution
+  - comparison
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+  - https://data.worldbank.org/indicator/SP.URB.TOTL
+  metric_keywords:
+  - urban population share
+  - urban population
+- id: wiki_continents
+  domain: en.wikipedia.org
+  preferred_domains:
+  - en.wikipedia.org
+  role: entity_list
+  format: html_table
+  mine_adapter: wiki_entities
+  categories:
+  - distribution
+  - relationship
+  difficulty_range:
+  - medium
+  sample_urls:
+  - https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_by_continent
+  metric_keywords:
+  - countries by continent
+- id: wiki_g20_members
+  domain: en.wikipedia.org
+  preferred_domains:
+  - en.wikipedia.org
+  role: entity_list
+  format: html_table
+  mine_adapter: wiki_entities
+  categories:
+  - comparison
+  - relationship
+  difficulty_range:
+  - easy
+  - medium
+  - hard
+  sample_urls:
+  - https://en.wikipedia.org/wiki/G20
+  metric_keywords:
+  - G20 members
+  - country list

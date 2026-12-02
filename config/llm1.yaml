@@ -1,0 +1,20 @@
+provider:
+  provider_id: deepseek
+  base_url: xxxxxx
+  model: deepseek-v4-pro
+  timeout_sec: 120
+  max_retries: 3
+  retry_backoff_sec: 2.0
+concurrency:
+  max_probed: 32
+batch:
+  temperature: 0.7
+  parse_retries: 2
+forbidden_terms:
+- World Bank
+- Wikipedia
+- OECD
+- IMF
+- UN Data
+- http
+- www

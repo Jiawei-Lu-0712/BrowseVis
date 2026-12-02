@@ -1,0 +1,10 @@
+Item id: {item_id}
+
+Natural language query (NLQ):
+{nlq}
+
+Data table (WIDE format, JSON list of row objects):
+{data_table_json}
+
+Generate visualization code that satisfies the NLQ using the provided table.
+Return JSON: {{"viz_code": "<python code as one JSON string with \\n escapes>"}}

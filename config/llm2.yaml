@@ -1,0 +1,28 @@
+provider:
+  provider_id: deepseek
+  base_url: xxxxxx
+  model: deepseek-v4-pro
+  timeout_sec: 120
+  max_retries: 3
+  retry_backoff_sec: 2.0
+concurrency:
+  max_probed: 32
+batch:
+  default_limit: 10
+  temperature: 0.3
+  parse_retries: 2
+  anchor_state_path: 
+  llm1_state_path: 
+  state_path: 
+  summary_path: 
+exec:
+  max_retries: 3
+  timeout_sec: 60
+  stderr_max_chars: 4096
+forbidden_imports:
+- requests
+- urllib
+- selenium
+- sqlite3
+- httpx
+- aiohttp

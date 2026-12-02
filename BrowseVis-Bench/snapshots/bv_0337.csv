@@ -1,0 +1,22 @@
+Country Name,Country Code,Indicator Name,Indicator Code,2021
+United States,USA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.942961672907101
+United States,USA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,17.5751653495616
+United States,USA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,76.2563816410471
+Japan,JPN,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.938649382602401
+Japan,JPN,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,28.4504840570129
+Japan,JPN,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,70.064497929455
+Germany,DEU,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.753895620719434
+Germany,DEU,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,25.1570468778005
+Germany,DEU,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,63.5453543127468
+United Kingdom,GBR,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.698210493866494
+United Kingdom,GBR,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,16.9553165949957
+United Kingdom,GBR,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,72.1686675403806
+France,FRA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.46334541457898
+France,FRA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,16.0877289574672
+France,FRA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,70.6735726050728
+Italy,ITA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.83339290794707
+Italy,ITA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,22.5572771105288
+Italy,ITA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,64.8364560164046
+Canada,CAN,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.59798849520844
+Canada,CAN,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,25.606265130749
+Canada,CAN,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,66.1138262166808
