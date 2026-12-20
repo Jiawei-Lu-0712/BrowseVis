@@ -1,0 +1,164 @@
+Country Name,Country Code,region,2000
+Australia,AUS,East Asia & Pacific,4.45743705920869
+Brunei Darussalam,BRN,East Asia & Pacific,1.55815247634946
+Cambodia,KHM,East Asia & Pacific,-0.791992529473567
+China,CHN,East Asia & Pacific,0.347811226864587
+Fiji,FJI,East Asia & Pacific,1.09216459977388
+"Hong Kong SAR, China",HKG,East Asia & Pacific,-3.68550368550369
+Indonesia,IDN,East Asia & Pacific,3.68862037056682
+Japan,JPN,East Asia & Pacific,-0.676578683595175
+"Korea, Rep.",KOR,East Asia & Pacific,2.25916580080157
+Lao PDR,LAO,East Asia & Pacific,25.0846414281315
+"Macao SAR, China",MAC,East Asia & Pacific,-1.60971883961897
+Malaysia,MYS,East Asia & Pacific,1.53474023697699
+"Micronesia, Fed. Sts.",FSM,East Asia & Pacific,2.15851810619419
+Mongolia,MNG,East Asia & Pacific,11.5955387593327
+Myanmar,MMR,East Asia & Pacific,-0.109165514668565
+New Zealand,NZL,East Asia & Pacific,2.6152344624632
+Papua New Guinea,PNG,East Asia & Pacific,15.5958933107535
+Philippines,PHL,East Asia & Pacific,3.9771250324928
+Samoa,WSM,East Asia & Pacific,0.966782350024729
+Singapore,SGP,East Asia & Pacific,1.36162392448456
+Solomon Islands,SLB,East Asia & Pacific,7.88956186986721
+Thailand,THA,East Asia & Pacific,1.59196917460972
+Tonga,TON,East Asia & Pacific,6.32763551411153
+Vanuatu,VUT,East Asia & Pacific,2.53768844221106
+Viet Nam,VNM,East Asia & Pacific,-1.71033727851111
+Albania,ALB,Europe & Central Asia,0.0500181363468103
+Armenia,ARM,Europe & Central Asia,-0.790883768934757
+Austria,AUT,Europe & Central Asia,2.34486285357281
+Azerbaijan,AZE,Europe & Central Asia,1.80500303704356
+Belarus,BLR,Europe & Central Asia,168.620235850933
+Belgium,BEL,Europe & Central Asia,2.544517761909
+Bulgaria,BGR,Europe & Central Asia,10.3162621289989
+Croatia,HRV,Europe & Central Asia,4.61131554737801
+Cyprus,CYP,Europe & Central Asia,4.14165764702055
+Czechia,CZE,Europe & Central Asia,3.77538829151729
+Denmark,DNK,Europe & Central Asia,2.90328203236461
+Estonia,EST,Europe & Central Asia,4.01848952508763
+Finland,FIN,Europe & Central Asia,3.04210080667792
+France,FRA,Europe & Central Asia,1.67595988720928
+Georgia,GEO,Europe & Central Asia,4.06396201382596
+Germany,DEU,Europe & Central Asia,1.44026838719741
+Greece,GRC,Europe & Central Asia,3.1511816249383
+Hungary,HUN,Europe & Central Asia,9.80361016908125
+Iceland,ISL,Europe & Central Asia,5.13647123245144
+Ireland,IRL,Europe & Central Asia,5.57763269940387
+Italy,ITA,Europe & Central Asia,2.53768532095002
+Kazakhstan,KAZ,Europe & Central Asia,13.1808905865731
+Kyrgyz Republic,KGZ,Europe & Central Asia,18.7007342838023
+Latvia,LVA,Europe & Central Asia,2.65425477796048
+Lithuania,LTU,Europe & Central Asia,0.981615478857598
+Luxembourg,LUX,Europe & Central Asia,3.15076707022596
+Moldova,MDA,Europe & Central Asia,31.2993015817784
+Netherlands,NLD,Europe & Central Asia,2.36052233801958
+North Macedonia,MKD,Europe & Central Asia,6.60742291038536
+Norway,NOR,Europe & Central Asia,3.08550609131279
+Poland,POL,Europe & Central Asia,9.90017538843065
+Portugal,PRT,Europe & Central Asia,2.85303039287156
+Romania,ROU,Europe & Central Asia,45.6665940440238
+Russian Federation,RUS,Europe & Central Asia,20.7987606558704
+Serbia,SRB,Europe & Central Asia,71.1206287946541
+Slovak Republic,SVK,Europe & Central Asia,12.0357805974299
+Slovenia,SVN,Europe & Central Asia,8.91174418658757
+Spain,ESP,Europe & Central Asia,3.43351563418764
+Sweden,SWE,Europe & Central Asia,0.899143734041715
+Switzerland,CHE,Europe & Central Asia,1.55852919679008
+Turkiye,TUR,Europe & Central Asia,54.9153705812683
+Ukraine,UKR,Europe & Central Asia,28.2030972388552
+United Kingdom,GBR,Europe & Central Asia,1.18295624210408
+Antigua and Barbuda,ATG,Latin America & Caribbean,0.77177979690018
+Aruba,ABW,Latin America & Caribbean,4.04402131190512
+"Bahamas, The",BHS,Latin America & Caribbean,1.60632941740579
+Barbados,BRB,Latin America & Caribbean,2.43581303489138
+Belize,BLZ,Latin America & Caribbean,3.06743966930585
+Bolivia,BOL,Latin America & Caribbean,4.60822998872598
+Brazil,BRA,Latin America & Caribbean,7.04414105947266
+Chile,CHL,Latin America & Caribbean,3.84327295706565
+Colombia,COL,Latin America & Caribbean,9.22534818585366
+Costa Rica,CRI,Latin America & Caribbean,10.9615496593622
+Dominica,DMA,Latin America & Caribbean,0.856946805358483
+Dominican Republic,DOM,Latin America & Caribbean,7.72413566181616
+Ecuador,ECU,Latin America & Caribbean,96.0963756926096
+El Salvador,SLV,Latin America & Caribbean,2.27128756828723
+Grenada,GRD,Latin America & Caribbean,2.18181818181821
+Guatemala,GTM,Latin America & Caribbean,5.97757734737136
+Guyana,GUY,Latin America & Caribbean,6.14854333024872
+Haiti,HTI,Latin America & Caribbean,9.33322197565603
+Honduras,HND,Latin America & Caribbean,11.0480349344976
+Jamaica,JAM,Latin America & Caribbean,8.17108356120225
+Mexico,MEX,Latin America & Caribbean,9.49156149435403
+Nicaragua,NIC,Latin America & Caribbean,7.06991352252517
+Panama,PAN,Latin America & Caribbean,1.49896111605778
+Paraguay,PRY,Latin America & Caribbean,8.98215976750022
+Peru,PER,Latin America & Caribbean,3.75733833344474
+St. Kitts and Nevis,KNA,Latin America & Caribbean,2.14885532743696
+St. Lucia,LCA,Latin America & Caribbean,3.7107860871361
+St. Vincent and the Grenadines,VCT,Latin America & Caribbean,0.167679637488279
+Suriname,SUR,Latin America & Caribbean,59.401686545079
+Trinidad and Tobago,TTO,Latin America & Caribbean,3.55541319666877
+Uruguay,URY,Latin America & Caribbean,4.76382472733251
+Algeria,DZA,"Middle East, North Africa, Afghanistan & Pakistan",0.339163189071768
+Bahrain,BHR,"Middle East, North Africa, Afghanistan & Pakistan",-0.70485295309079
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",2.68380535348546
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",14.4767513188567
+Iraq,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",4.97896213183731
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",1.03263640999489
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",0.66688092559796
+Kuwait,KWT,"Middle East, North Africa, Afghanistan & Pakistan",1.81294613887089
+Libya,LBY,"Middle East, North Africa, Afghanistan & Pakistan",-2.90000000000024
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",2.36959287531806
+Morocco,MAR,"Middle East, North Africa, Afghanistan & Pakistan",1.89463456763464
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",4.36666451291681
+Qatar,QAT,"Middle East, North Africa, Afghanistan & Pakistan",1.65033522434232
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",-1.12499838517645
+Syrian Arab Republic,SYR,"Middle East, North Africa, Afghanistan & Pakistan",-3.84615384615379
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",2.96230794738605
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",2.79819892435758
+"Yemen, Rep.",YEM,"Middle East, North Africa, Afghanistan & Pakistan",4.58999999999981
+Canada,CAN,North America,2.71943995691976
+United States,USA,North America,3.37685727149929
+Bangladesh,BGD,South Asia,2.20825620937535
+Bhutan,BTN,South Asia,4.01212081070342
+India,IND,South Asia,4.0094359104519
+Maldives,MDV,South Asia,-1.17475681175946
+Nepal,NPL,South Asia,2.47882020709136
+Sri Lanka,LKA,South Asia,6.17627591012045
+Angola,AGO,Sub-Saharan Africa,324.996871601321
+Benin,BEN,Sub-Saharan Africa,4.16540442290283
+Botswana,BWA,Sub-Saharan Africa,8.60148514851491
+Burkina Faso,BFA,Sub-Saharan Africa,-0.304212168486803
+Burundi,BDI,Sub-Saharan Africa,24.4320242102151
+Cabo Verde,CPV,Sub-Saharan Africa,-2.47745668519835
+Cameroon,CMR,Sub-Saharan Africa,1.22719012976132
+Central African Republic,CAF,Sub-Saharan Africa,3.20340091563112
+Chad,TCD,Sub-Saharan Africa,3.82260088086306
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa,513.906843747535
+"Congo, Rep.",COG,Sub-Saharan Africa,-0.881991517025431
+Cote d'Ivoire,CIV,Sub-Saharan Africa,2.53077516737997
+Equatorial Guinea,GNQ,Sub-Saharan Africa,4.80228886901398
+Eswatini,SWZ,Sub-Saharan Africa,12.2085358545844
+Ethiopia,ETH,Sub-Saharan Africa,0.662458109266482
+Gabon,GAB,Sub-Saharan Africa,0.504920025834859
+"Gambia, The",GMB,Sub-Saharan Africa,0.8449695667737
+Ghana,GHA,Sub-Saharan Africa,40.240933123914
+Guinea-Bissau,GNB,Sub-Saharan Africa,8.63632094930278
+Kenya,KEN,Sub-Saharan Africa,9.98002515350979
+Lesotho,LSO,Sub-Saharan Africa,6.13197538722696
+Madagascar,MDG,Sub-Saharan Africa,11.859684500028
+Malawi,MWI,Sub-Saharan Africa,29.5814884631684
+Mali,MLI,Sub-Saharan Africa,-0.677661659046769
+Mauritania,MRT,Sub-Saharan Africa,3.25406745833358
+Mauritius,MUS,Sub-Saharan Africa,4.19928825622807
+Niger,NER,Sub-Saharan Africa,2.90014973599108
+Nigeria,NGA,Sub-Saharan Africa,6.9332921556516
+Rwanda,RWA,Sub-Saharan Africa,3.89952980284712
+Sao Tome and Principe,STP,Sub-Saharan Africa,12.2089456308977
+Senegal,SEN,Sub-Saharan Africa,0.731981981981597
+Seychelles,SYC,Sub-Saharan Africa,6.26876876876878
+South Africa,ZAF,Sub-Saharan Africa,5.33895913599828
+Sudan,SDN,Sub-Saharan Africa,7.12125897172291
+Tanzania,TZA,Sub-Saharan Africa,5.92396109637479
+Togo,TGO,Sub-Saharan Africa,1.86260595463067
+Uganda,UGA,Sub-Saharan Africa,3.39202158512998
+Zambia,ZMB,Sub-Saharan Africa,26.0304117888121

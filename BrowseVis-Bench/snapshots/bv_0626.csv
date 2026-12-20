@@ -1,0 +1,208 @@
+country,continent,renewable_share_pct
+Afghanistan,Asia,45.0
+Albania,Europe,41.4
+Algeria,Africa,0.4
+American Samoa,Oceania,0.0
+Andorra,Europe,14.5
+Angola,Africa,73.8
+Antigua and Barbuda,North America,0.0
+Argentina,South America,9.8
+Armenia,Asia,7.2
+Aruba,North America,0.2
+Australia,Oceania,8.4
+Austria,Europe,26.4
+Azerbaijan,Asia,2.1
+Bahamas,North America,0.0
+Bahrain,Asia,0.0
+Bangladesh,Asia,60.2
+Barbados,North America,11.9
+Belarus,Europe,5.7
+Belgium,Europe,1.4
+Belize,North America,34.5
+Benin,Africa,70.3
+Bermuda,North America,0.5
+Bhutan,Asia,91.4
+Bolivia,South America,29.2
+Bosnia and Herzegovina,Europe,19.4
+Botswana,Africa,38.5
+Brazil,South America,42.7
+British Virgin Islands,North America,0.9
+Brunei,Asia,0.0
+Bulgaria,Europe,8.0
+Burkina Faso,Africa,83.9
+Burundi,Africa,93.2
+Cambodia,Asia,81.6
+Cameroon,Africa,84.6
+Canada,North America,20.3
+Cape Verde,Africa,27.9
+Cayman Islands,North America,0.0
+Central African Republic,Africa,88.9
+Chad,Africa,88.7
+Chile,South America,31.4
+China,Asia,29.6
+Colombia,South America,27.9
+Comoros,Africa,69.9
+Congo,Africa,64.9
+Costa Rica,North America,33.0
+Cote d'Ivoire,Africa,63.7
+Croatia,Europe,26.8
+Cuba,North America,34.4
+Curacao,North America,0.1
+Cyprus,Europe,3.1
+Czechia,Europe,5.9
+Democratic Republic of Congo,Africa,97.9
+Denmark,Europe,10.7
+Djibouti,Africa,31.4
+Dominica,North America,11.1
+Dominican Republic,North America,19.1
+Ecuador,South America,19.4
+Egypt,Africa,8.3
+El Salvador,North America,33.5
+Equatorial Guinea,Africa,45.9
+Eritrea,Africa,76.8
+Estonia,Europe,19.8
+Eswatini,Africa,60.1
+Ethiopia,Africa,95.5
+Faroe Islands,Europe,2.8
+Fiji,Oceania,50.1
+Finland,Europe,31.7
+France,Europe,9.3
+French Polynesia,Oceania,8.8
+Gabon,Africa,72.8
+Gambia,Africa,62.9
+Georgia,Asia,47.2
+Germany,Europe,3.7
+Ghana,Africa,71.6
+Gibraltar,Europe,0.0
+Greece,Europe,7.8
+Greenland,North America,9.2
+Grenada,North America,10.5
+Guam,Oceania,0.4
+Guatemala,North America,62.7
+Guinea,Africa,85.5
+Guinea-Bissau,Africa,91.2
+Guyana,South America,30.4
+Haiti,North America,80.8
+Honduras,North America,55.2
+Hong Kong,Asia,0.0
+Hungary,Europe,5.2
+Iceland,Europe,60.7
+India,Asia,46.9
+Indonesia,Asia,45.6
+Iran,Asia,0.4
+Iraq,Asia,0.4
+Ireland,Europe,2.0
+Israel,Asia,6.0
+Italy,Europe,5.1
+Jamaica,North America,9.3
+Japan,Asia,3.7
+Jordan,Asia,2.1
+Kazakhstan,Asia,2.5
+Kenya,Africa,76.8
+Kiribati,Oceania,54.7
+Kuwait,Asia,0.0
+Kyrgyzstan,Asia,35.2
+Laos,Asia,81.5
+Latvia,Europe,35.8
+Lebanon,Asia,4.9
+Lesotho,Africa,56.7
+Liberia,Africa,91.3
+Libya,Africa,2.0
+Liechtenstein,Europe,54.0
+Lithuania,Europe,17.2
+Luxembourg,Europe,6.8
+Macao,Asia,0.2
+Madagascar,Africa,82.2
+Malawi,Africa,82.6
+Malaysia,Asia,4.4
+Maldives,Asia,2.3
+Mali,Africa,83.5
+Malta,Europe,0.0
+Marshall Islands,Oceania,19.6
+Mauritania,Africa,44.4
+Mauritius,Africa,20.4
+Mexico,North America,12.2
+Micronesia (country),Oceania,1.3
+Moldova,Europe,5.7
+Mongolia,Asia,5.7
+Morocco,Africa,15.5
+Mozambique,Africa,93.6
+Myanmar,Asia,80.2
+Namibia,Africa,34.8
+Nauru,Oceania,0.0
+Nepal,Asia,88.3
+Netherlands,Europe,1.7
+New Caledonia,Oceania,7.5
+New Zealand,Oceania,26.4
+Nicaragua,North America,58.4
+Niger,Africa,87.6
+Nigeria,Africa,86.0
+North Korea,Asia,8.7
+North Macedonia,Europe,19.4
+Northern Mariana Islands,Oceania,0.0
+Norway,Europe,60.2
+Oman,Asia,0.0
+Pakistan,Asia,51.0
+Palau,Oceania,0.0
+Palestine,Asia,17.5
+Panama,North America,27.7
+Papua New Guinea,Oceania,66.4
+Paraguay,South America,70.4
+Peru,South America,38.6
+Philippines,Asia,33.9
+Poland,Europe,6.9
+Portugal,Europe,20.1
+Puerto Rico,North America,0.6
+Qatar,Asia,0.1
+Romania,Europe,16.4
+Russia,Europe,3.5
+Rwanda,Africa,86.8
+Saint Kitts and Nevis,North America,26.4
+Saint Lucia,North America,24.0
+Saint Vincent and the Grenadines,North America,8.5
+Samoa,Oceania,59.7
+Sao Tome and Principe,Africa,54.7
+Saudi Arabia,Asia,0.0
+Senegal,Africa,47.5
+Serbia,Europe,22.1
+Seychelles,Africa,1.5
+Sierra Leone,Africa,93.3
+Singapore,Asia,0.3
+Slovakia,Europe,3.7
+Slovenia,Europe,18.0
+Solomon Islands,Oceania,55.3
+Somalia,Africa,93.3
+South Africa,Africa,16.2
+South Korea,Asia,0.7
+Spain,Europe,7.9
+Sri Lanka,Asia,64.2
+Sudan,Africa,80.4
+Suriname,South America,23.6
+Sweden,Europe,39.8
+Switzerland,Europe,18.2
+Syria,Asia,2.0
+Tajikistan,Asia,62.4
+Tanzania,Africa,93.6
+Thailand,Asia,21.8
+Togo,Africa,77.1
+Tonga,Oceania,2.5
+Trinidad and Tobago,North America,0.8
+Tunisia,Africa,14.2
+Turkey,Asia,17.3
+Turkmenistan,Asia,0.1
+Turks and Caicos Islands,North America,0.4
+Tuvalu,Oceania,0.0
+Uganda,Africa,95.3
+Ukraine,Europe,1.2
+United Arab Emirates,Asia,0.1
+United Kingdom,Europe,1.0
+United States,North America,5.4
+United States Virgin Islands,North America,0.5
+Uruguay,South America,38.7
+Uzbekistan,Asia,0.7
+Vanuatu,Oceania,49.5
+Venezuela,South America,15.3
+Vietnam,Asia,57.7
+Yemen,Asia,0.9
+Zambia,Africa,90.0
+Zimbabwe,Africa,69.5

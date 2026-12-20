@@ -1,0 +1,22 @@
+Country Name,Country Code,Indicator Name,Indicator Code,2018
+Canada,CAN,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.69989005552688
+Canada,CAN,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,24.9408903086944
+Canada,CAN,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,66.5472246848154
+France,FRA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.53110170543578
+France,FRA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,16.725283255726
+France,FRA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,70.1367025071467
+Germany,DEU,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.742451289010288
+Germany,DEU,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,25.8506477811784
+Germany,DEU,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,62.7863181160328
+Italy,ITA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.85755612561626
+Italy,ITA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,20.9865490224579
+Italy,ITA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,66.170569852449
+Japan,JPN,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.01125619011391
+Japan,JPN,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,29.4467134085972
+Japan,JPN,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,69.1196838814134
+United Kingdom,GBR,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.563097756036101
+United Kingdom,GBR,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,18.0023660420923
+United Kingdom,GBR,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,70.7503687442985
+United States,USA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.898498260790929
+United States,USA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,18.5195461519261
+United States,USA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,76.2769100268409

@@ -1,0 +1,182 @@
+country,continent,internet_users_pct
+Afghanistan,Asia,16.79999924
+Albania,Europe,65.40000153
+Algeria,Africa,49.0384680793271
+Andorra,Europe,93.5
+Angola,Africa,29.0
+Antigua and Barbuda,North America,70.81790161
+Argentina,South America,77.7
+Armenia,Asia,68.2450522610271
+Australia,Oceania,90.0082016
+Austria,Europe,87.4791372262556
+Azerbaijan,Asia,79.7999954887896
+Bahamas,North America,83.0
+Bahrain,Asia,98.6446725799886
+Bangladesh,Asia,25.56509972
+Barbados,North America,70.72650146
+Belarus,Europe,79.1298866919307
+Belgium,Europe,88.6473429951691
+Belize,North America,53.59360123
+Benin,Africa,19.0
+Bhutan,Asia,63.48680115
+Bolivia,South America,44.2861422024283
+Bosnia and Herzegovina,Europe,70.1201350394885
+Botswana,Africa,46.12509918
+Brazil,South America,70.4342825404361
+Brunei,Asia,95.0
+Bulgaria,Europe,64.78201069118
+Burkina Faso,Africa,8.498900414
+Burundi,Africa,4.019499779
+Cambodia,Asia,65.0
+Cameroon,Africa,29.70000076
+Canada,North America,94.64
+Cape Verde,Africa,59.5
+Central African Republic,Africa,5.099999905
+Chad,Africa,6.956299782
+Chile,South America,84.90000153
+China,Asia,65.35839844
+Colombia,South America,64.1263768204459
+Congo,Africa,11.8071003
+Costa Rica,North America,73.4797284369906
+Cote d'Ivoire,Africa,37.5465361301281
+Croatia,Europe,75.2946259897258
+Cuba,North America,62.6789236230601
+Cyprus,Europe,84.4335825186889
+Czechia,Europe,80.6881675434288
+Democratic Republic of Congo,Africa,11.69999981
+Denmark,Europe,97.3192043651002
+Djibouti,Africa,57.06169891
+Dominican Republic,North America,74.8220483597284
+East Timor,Asia,27.60000038
+Ecuador,South America,57.5
+Egypt,Africa,46.92433676792
+El Salvador,North America,43.79999924
+Equatorial Guinea,Africa,29.39999962
+Eritrea,Africa,5.293000221
+Estonia,Europe,89.3570077747426
+Eswatini,Africa,39.38100052
+Ethiopia,Africa,15.88619995
+Fiji,Oceania,58.2364006
+Finland,Europe,88.8899599985585
+France,Europe,82.0431867788484
+Gabon,Africa,55.42020035
+Gambia,Africa,28.30900002
+Georgia,Asia,62.7179081974285
+Germany,Europe,87.037112092841
+Ghana,Africa,43.0
+Greece,Europe,72.2383733920483
+Grenada,North America,61.42459869
+Guatemala,North America,41.5
+Guinea,Africa,21.8300230430563
+Guinea-Bissau,Africa,15.69999981
+Guyana,South America,48.59889984
+Haiti,North America,32.4736271300557
+Honduras,North America,36.0400608231468
+Hong Kong,Asia,90.5073953294283
+Hungary,Europe,76.0743606365063
+Iceland,Europe,99.0109539916991
+India,Asia,20.0813000379384
+Indonesia,Asia,39.9046386385762
+Iran,Asia,70.2005650008363
+Iraq,Asia,33.92810059
+Ireland,Europe,87.0001401148942
+Israel,Asia,83.7331569615326
+Italy,Europe,74.3871829234822
+Jamaica,North America,68.2145170876072
+Japan,Asia,88.7463508901772
+Jordan,Asia,65.2
+Kazakhstan,Asia,78.9039190578816
+Kenya,Africa,19.5
+Kiribati,Oceania,32.9864006
+Kuwait,Asia,99.5988495907557
+Kyrgyzstan,Asia,62.8
+Laos,Asia,36.27130127
+Latvia,Europe,83.5771748630956
+Lebanon,Asia,80.90000153
+Lesotho,Africa,40.79999924
+Liberia,Africa,17.27770042
+Libya,Africa,47.5
+Lithuania,Europe,79.7225827680518
+Luxembourg,Europe,97.061298705829
+Macao,Asia,83.7940896091516
+Madagascar,Africa,7.747799873
+Malawi,Africa,8.798299789
+Malaysia,Asia,81.2010486181174
+Maldives,Asia,70.93689728
+Mali,Africa,21.39999962
+Malta,Europe,81.6580442928014
+Marshall Islands,Oceania,43.88249969
+Mauritania,Africa,22.96699905
+Mauritius,Africa,58.596169704299
+Mexico,North America,56.6595667981289
+Micronesia (country),Oceania,36.61460114
+Moldova,Europe,72.54239655
+Mongolia,Asia,47.1300018848989
+Montenegro,Europe,71.5171004874886
+Morocco,Africa,64.8038651924043
+Mozambique,Africa,10.89999962
+Myanmar,Asia,29.37899971
+Namibia,Africa,42.8207016
+Nepal,Asia,28.60000038
+Netherlands,Europe,91.8918918918919
+New Zealand,Oceania,89.0
+Nicaragua,North America,33.9129982
+Niger,Africa,10.74180031
+Nigeria,Africa,27.74370003
+North Macedonia,Europe,79.1677551850871
+Norway,Europe,96.4916579887094
+Oman,Asia,85.5
+Pakistan,Asia,15.34000015
+Palestine,Asia,64.3999937114499
+Panama,North America,61.8055313202468
+Papua New Guinea,Oceania,12.35789967
+Paraguay,South America,64.9935430235756
+Peru,South America,55.0543342443197
+Philippines,Asia,44.09999847
+Poland,Europe,77.5417345350006
+Portugal,Europe,74.6609681487507
+Puerto Rico,North America,70.8563997424362
+Qatar,Asia,99.6528491261175
+Romania,Europe,70.6812779273268
+Russia,Europe,80.8647218726954
+Rwanda,Africa,19.16659927
+Saint Kitts and Nevis,North America,68.60479736
+Saint Lucia,North America,60.11259842
+Saint Vincent and the Grenadines,North America,56.0
+Sao Tome and Principe,Africa,37.99380112
+Saudi Arabia,Asia,93.3100018480347
+Senegal,Africa,35.29999924
+Serbia,Europe,73.360709154564
+Seychelles,Africa,69.23660278
+Sierra Leone,Africa,14.42230034
+Singapore,Asia,88.1656360313447
+Slovakia,Europe,80.4489224826099
+Slovenia,Europe,79.7499765956562
+Solomon Islands,Oceania,20.8593998
+South Africa,Africa,62.40000153
+South Korea,Asia,96.0228595797887
+South Sudan,Africa,4.800000191
+Spain,Europe,86.107235525659
+Sri Lanka,Asia,28.33620071
+Suriname,South America,55.10210037
+Sweden,Europe,89.2469631588137
+Switzerland,Europe,91.80000305
+Syria,Asia,33.77000046
+Tajikistan,Asia,32.59999847
+Tanzania,Africa,15.49069977
+Thailand,Asia,56.8174809301456
+Togo,Africa,15.5
+Tonga,Oceania,48.80789948
+Trinidad and Tobago,North America,72.76029968
+Tunisia,Africa,64.1908102327387
+Turkey,Asia,71.0427608433809
+Uganda,Africa,9.326299667
+Ukraine,Europe,62.5531553933869
+United Arab Emirates,Asia,98.4500017817194
+United Kingdom,Europe,90.692008988783
+United States,North America,88.498903165152
+Uruguay,South America,80.7268428795854
+Uzbekistan,Asia,55.2000006732722
+Vietnam,Asia,69.8479286837965
+Zambia,Africa,14.2999970950012
+Zimbabwe,Africa,25.0

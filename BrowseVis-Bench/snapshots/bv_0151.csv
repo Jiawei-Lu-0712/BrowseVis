@@ -1,0 +1,13 @@
+entity,membership_status,membership
+Japan,Member,1
+South Korea,Member,1
+French Polynesia,Non-member,0
+Andorra,Non-member,0
+Switzerland,Non-member,0
+Australia,Member,1
+Singapore,Non-member,0
+Italy,Member,1
+Spain,Non-member,0
+Réunion,Non-member,0
+France,Member,1
+Norway,Non-member,0

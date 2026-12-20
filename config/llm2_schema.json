@@ -1,0 +1,10 @@
+{
+  "required_top_level": ["item_id", "gold_code", "code_metadata", "self_check"],
+  "required_code_metadata": ["library", "reads_snapshot", "applies_time_filter", "chart_type_implemented", "interaction_implemented"],
+  "required_self_check": [
+    "uses_snapshot_path_only",
+    "no_web_access",
+    "matches_chart_spec",
+    "assigns_gold_df"
+  ]
+}

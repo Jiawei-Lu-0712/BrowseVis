@@ -1,0 +1,18 @@
+Benchmark item id: {item_id}
+
+Natural language query (NLQ):
+{nlq}
+
+History:
+{history}
+
+Task:
+1. Determine what data is needed to answer the NLQ.
+2. When ready, respond with Final Answer as ONE JSON object with top-level keys
+   viz_code, data_table, extraction_log only:
+   - viz_code: Python code using pandas + Altair (assign `chart`). In JSON, use escaped newlines (\\n), not literal line breaks.
+   - data_table: WIDE table as a list of row objects. First key = entity column. Preserve original source names.
+   - extraction_log: metadata including source_urls (where the data came from)
+
+Respond with that single JSON object only. No markdown explanation or extra text.
+Markdown code fence around the whole object is optional.

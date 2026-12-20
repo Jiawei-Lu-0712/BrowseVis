@@ -1,0 +1,19 @@
+Your previous gold_code failed validation or execution.
+
+failure_kind: {failure_kind}
+
+Error / mismatch summary:
+{error_summary}
+
+Previous gold_code:
+```python
+{previous_gold_code}
+```
+
+Original anchored item (do not drift from NLQ or chart_spec):
+{original_input_json}
+
+Fix the code. Output the same JSON schema with corrected gold_code.
+Ensure gold_df is assigned with the filtered data used for the chart.
+Use snapshot_path for reading data. No web access.
+Treat semantic validation errors (interaction, encodings, facets, point marks, stack parts, titles, or empty gold_df) as binding requirements; do not work around them by changing metadata.

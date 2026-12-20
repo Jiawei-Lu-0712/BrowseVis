@@ -1,0 +1,216 @@
+country,continent,population
+Afghanistan,Asia,39068979.0
+Albania,Europe,2528480.0
+Algeria,Africa,44042091.0
+American Samoa,Oceania,49761.0
+Andorra,Europe,77380.0
+Angola,Africa,33451132.0
+Antigua and Barbuda,North America,91846.0
+Argentina,South America,45191965.0
+Armenia,Asia,2961500.0
+Aruba,North America,108587.0
+Australia,Oceania,25649248.0
+Austria,Europe,8916864.0
+Azerbaijan,Asia,10093121.0
+Bahamas,North America,395863.0
+Bahrain,Asia,1472204.0
+Bangladesh,Asia,166298024.0
+Barbados,North America,281698.0
+Belarus,Europe,9379952.0
+Belgium,Europe,11538604.0
+Belize,North America,390812.0
+Benin,Africa,13070169.0
+Bermuda,North America,64382.0
+Bhutan,Asia,770006.0
+Bolivia,South America,11816299.0
+Bosnia and Herzegovina,Europe,3299349.0
+Botswana,Africa,2365894.0
+Brazil,South America,208660842.0
+British Virgin Islands,North America,37135.0
+Brunei,Asia,447404.0
+Bulgaria,Europe,6550696.0
+Burkina Faso,Africa,21478690.0
+Burundi,Africa,12617036.0
+Cambodia,Asia,16725474.0
+Cameroon,Africa,26210558.0
+Canada,North America,38028638.0
+Cape Verde,Africa,514679.0
+Cayman Islands,North America,68684.0
+Central African Republic,Africa,5026628.0
+Chad,Africa,17224679.0
+Chile,South America,19370624.0
+China,Asia,1411100000.0
+Colombia,South America,50629997.0
+Comoros,Africa,802163.0
+Congo,Africa,5752791.0
+Costa Rica,North America,5034320.0
+Cote d'Ivoire,Africa,28915449.0
+Croatia,Europe,3914206.0
+Cuba,North America,11176354.0
+Curacao,North America,155482.0
+Cyprus,Europe,1302247.0
+Czechia,Europe,10697858.0
+Democratic Republic of Congo,Africa,95989998.0
+Denmark,Europe,5831404.0
+Djibouti,Africa,1105188.0
+Dominica,North America,67573.0
+Dominican Republic,North America,11008300.0
+East Timor,Asia,1326053.0
+Ecuador,South America,17546065.0
+Egypt,Africa,109315124.0
+El Salvador,North America,6234673.0
+Equatorial Guinea,Africa,1716468.0
+Eritrea,Africa,3291271.0
+Estonia,Europe,1329522.0
+Eswatini,Africa,1192729.0
+Ethiopia,Africa,118917671.0
+Faroe Islands,Europe,52561.0
+Fiji,Oceania,914963.0
+Finland,Europe,5529543.0
+France,Europe,67601110.0
+French Polynesia,Oceania,279209.0
+Gabon,Africa,2322539.0
+Gambia,Africa,2515733.0
+Georgia,Asia,3722716.0
+Germany,Europe,83160871.0
+Ghana,Africa,31887809.0
+Gibraltar,Europe,36173.0
+Greece,Europe,10698599.0
+Greenland,North America,56367.0
+Grenada,North America,116341.0
+Guam,Oceania,162158.0
+Guatemala,North America,17357325.0
+Guinea,Africa,13371183.0
+Guinea-Bissau,Africa,2013255.0
+Guyana,South America,807481.0
+Haiti,North America,11243848.0
+Honduras,North America,10119640.0
+Hong Kong,Asia,7481000.0
+Hungary,Europe,9670419.0
+Iceland,Europe,366463.0
+India,Asia,1402617695.0
+Indonesia,Asia,274814866.0
+Iran,Asia,87723443.0
+Iraq,Asia,42116605.0
+Ireland,Europe,5039747.0
+Isle of Man,Europe,84064.0
+Israel,Asia,9215100.0
+Italy,Europe,59438851.0
+Jamaica,North America,2830739.0
+Japan,Asia,126261000.0
+Jordan,Asia,10865228.0
+Kazakhstan,Asia,19482117.0
+Kenya,Africa,52217334.0
+Kiribati,Oceania,126099.0
+Kuwait,Asia,4400267.0
+Kyrgyzstan,Asia,6726596.0
+Laos,Asia,7346533.0
+Latvia,Europe,1900449.0
+Lebanon,Asia,5702398.0
+Lesotho,Africa,2235727.0
+Liberia,Africa,5149463.0
+Libya,Africa,7045399.0
+Liechtenstein,Europe,38901.0
+Lithuania,Europe,2810369.0
+Luxembourg,Europe,630419.0
+Macao,Asia,685400.0
+Madagascar,Africa,28953556.0
+Malawi,Africa,19533888.0
+Malaysia,Asia,33889558.0
+Maldives,Asia,502118.0
+Mali,Africa,21713836.0
+Malta,Europe,515490.0
+Marshall Islands,Oceania,42706.0
+Mauritania,Africa,4600131.0
+Mauritius,Africa,1266014.0
+Mexico,North America,126799054.0
+Micronesia (country),Oceania,110916.0
+Moldova,Europe,2635130.0
+Monaco,Europe,38050.0
+Mongolia,Asia,3327204.0
+Montenegro,Europe,626590.0
+Morocco,Africa,36584208.0
+Mozambique,Africa,30783688.0
+Myanmar,Asia,53016522.0
+Namibia,Africa,2728762.0
+Nauru,Oceania,11643.0
+Nepal,Asia,28966574.0
+Netherlands,Europe,17441500.0
+New Caledonia,Oceania,284176.0
+New Zealand,Oceania,5072400.0
+Nicaragua,North America,6565267.0
+Niger,Africa,23717613.0
+Nigeria,Africa,213996181.0
+North Korea,Asia,26136312.0
+North Macedonia,Europe,1856124.0
+Northern Mariana Islands,Oceania,47528.0
+Norway,Europe,5379475.0
+Oman,Asia,4522497.0
+Pakistan,Asia,235001746.0
+Palau,Oceania,17792.0
+Palestine,Asia,4803269.0
+Panama,North America,4293261.0
+Papua New Guinea,Oceania,9815746.0
+Paraguay,South America,6603739.0
+Peru,South America,32838579.0
+Philippines,Asia,112081264.0
+Poland,Europe,37515748.0
+Portugal,Europe,10297081.0
+Puerto Rico,North America,3281591.0
+Qatar,Asia,2794148.0
+Romania,Europe,19265250.0
+Russia,Europe,145245148.0
+Rwanda,Africa,13065837.0
+Saint Kitts and Nevis,North America,46870.0
+Saint Lucia,North America,178250.0
+Saint Martin (French part),North America,31786.0
+Saint Vincent and the Grenadines,North America,103526.0
+Samoa,Oceania,211944.0
+San Marino,Europe,34770.0
+Sao Tome and Principe,Africa,217435.0
+Saudi Arabia,Asia,31552510.0
+Senegal,Africa,16789219.0
+Serbia,Europe,6899126.0
+Seychelles,Africa,98462.0
+Sierra Leone,Africa,7912558.0
+Singapore,Asia,5685807.0
+Sint Maarten (Dutch part),North America,41008.0
+Slovakia,Europe,5458827.0
+Slovenia,Europe,2102419.0
+Solomon Islands,Oceania,744498.0
+Somalia,Africa,16651191.0
+South Africa,Africa,60562381.0
+South Korea,Asia,51836239.0
+South Sudan,Africa,10698467.0
+Spain,Europe,47359424.0
+Sri Lanka,Asia,21919000.0
+Sudan,Africa,46789231.0
+Suriname,South America,612317.0
+Sweden,Europe,10353442.0
+Switzerland,Europe,8638167.0
+Syria,Asia,21049429.0
+Tajikistan,Asia,9749310.0
+Tanzania,Africa,60972798.0
+Thailand,Asia,71641484.0
+Togo,Africa,7788054.0
+Tonga,Oceania,105704.0
+Trinidad and Tobago,North America,1366725.0
+Tunisia,Africa,11974057.0
+Turkey,Asia,83384680.0
+Turkmenistan,Asia,6949912.0
+Turks and Caicos Islands,North America,44386.0
+Tuvalu,Oceania,10399.0
+Uganda,Africa,44457152.0
+Ukraine,Europe,44680014.0
+United Arab Emirates,Asia,9401038.0
+United Kingdom,Europe,66740000.0
+United States,North America,331578104.0
+United States Virgin Islands,North America,106290.0
+Uruguay,South America,3398968.0
+Uzbekistan,Asia,33586372.0
+Vanuatu,Oceania,298858.0
+Venezuela,South America,28444077.0
+Vietnam,Asia,98079191.0
+Yemen,Asia,36134863.0
+Zambia,Africa,19059395.0
+Zimbabwe,Africa,15526888.0

@@ -1,0 +1,10 @@
+Country Name,Country Code,Indicator Name,Indicator Code,2021
+United States,USA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.942961672907101
+United States,USA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,17.5751653495616
+United States,USA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,76.2563816410471
+Canada,CAN,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.59798849520844
+Canada,CAN,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,25.606265130749
+Canada,CAN,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,66.1138262166808
+Brazil,BRA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,6.5587626121061
+Brazil,BRA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,22.1234751955181
+Brazil,BRA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,56.9133841887799

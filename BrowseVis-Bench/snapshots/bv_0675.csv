@@ -1,0 +1,10 @@
+Country Name,Country Code,Indicator Name,Indicator Code,2020
+France,FRA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.4604342657704
+France,FRA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,16.272651205236
+France,FRA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,70.9770173200242
+United Kingdom,GBR,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,0.683760683760684
+United Kingdom,GBR,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,17.4957170827215
+United Kingdom,GBR,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,72.1096426823299
+Italy,ITA,"Agriculture, forestry, and fishing, value added (% of GDP)",NV.AGR.TOTL.ZS,1.9280162015612
+Italy,ITA,"Industry (including construction), value added (% of GDP)",NV.IND.TOTL.ZS,20.9642039077686
+Italy,ITA,"Services, value added (% of GDP)",NV.SRV.TOTL.ZS,66.7072551997983

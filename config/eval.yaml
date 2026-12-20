@@ -1,0 +1,27 @@
+bench_path: BrowseVis-Bench/test.json
+eval_backbones:
+  - gemini-3.5-flash
+  - gpt-5.4
+vlm_model: gemini-3.5-flash
+vlm_provider: openai_proxy
+score_weights:
+  data: 0.35
+  structure: 0.25
+  vlm: 0.40
+react:
+  max_turns: 10
+  # <= 0 (e.g. -1) disables the collected_tables row cap
+  max_collected_table_rows: -1
+runs_dir: runs/
+logs_dir: logs/eval_llm
+re_fetch:
+  # When scoring, pull the latest source values into BrowseVis-Bench/snapshots.
+  enabled: true
+  timeout_sec: 90
+concurrency:
+  # One-shot baselines each get their own overlapping pool; ReAct runs afterward.
+  default: 16
+  no_browse: 16
+  search_browse: 16
+  oracle: 16
+  react: 1

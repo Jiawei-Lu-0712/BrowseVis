@@ -1,0 +1,13 @@
+pyyaml
+requests
+pandas
+lxml
+html5lib
+beautifulsoup4
+playwright
+openai
+google-genai
+altair
+vl-convert-python
+Pillow
+tqdm

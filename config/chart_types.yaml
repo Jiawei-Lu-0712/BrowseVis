@@ -1,0 +1,61 @@
+# BrowseVis chart type vocabulary
+
+allowed:
+  - line_chart
+  - layered_dual_axis
+  - bump_chart
+  - line_with_ci_band
+  - bar_chart
+  - sorted_bar_chart
+  - diverging_bar_chart
+  - bar_line_dual_axis
+  - faceted_bar_chart
+  - scatter_plot
+  - bubble_chart
+  - scatter_with_regression
+  - histogram
+  - boxplot
+  - violin_plot
+  - ridgeline
+  - faceted_histogram
+  - heatmap
+  - pie_chart
+  - stacked_bar_chart
+  - normalized_stacked_bar
+  - donut_chart
+  - normalized_stacked_area
+  - waterfall_chart
+  - faceted_stacked_bar
+
+# Optional Altair interactions for stage-1 gold code (LLM-1 chooses; `none` always valid)
+interactions:
+  allowed:
+    - tooltip
+    - hover_highlight
+    - legend_filter
+  by_chart_type:
+    line_chart: []
+    layered_dual_axis: [tooltip, legend_filter]
+    bump_chart: [tooltip, hover_highlight, legend_filter]
+    line_with_ci_band: [tooltip, legend_filter]
+    bar_chart: [tooltip]
+    sorted_bar_chart: [tooltip, hover_highlight]
+    diverging_bar_chart: [tooltip]
+    bar_line_dual_axis: [tooltip]
+    faceted_bar_chart: [tooltip]
+    scatter_plot: []
+    bubble_chart: [tooltip]
+    scatter_with_regression: [tooltip, hover_highlight]
+    histogram: [tooltip]
+    boxplot: [tooltip]
+    violin_plot: [tooltip]
+    ridgeline: [tooltip]
+    faceted_histogram: [tooltip]
+    heatmap: [tooltip]
+    pie_chart: []
+    stacked_bar_chart: [tooltip, legend_filter]
+    normalized_stacked_bar: [tooltip, legend_filter]
+    donut_chart: [tooltip]
+    normalized_stacked_area: [tooltip, legend_filter]
+    waterfall_chart: [tooltip]
+    faceted_stacked_bar: [tooltip, legend_filter]

@@ -1,0 +1,9 @@
+entity,membership_status,membership
+Monaco,Non-member,0
+Singapore,Non-member,0
+Macau,Non-member,0
+Japan,Member,1
+Canada,Member,1
+San Marino,Non-member,0
+Hong Kong,Non-member,0
+Iceland,Non-member,0

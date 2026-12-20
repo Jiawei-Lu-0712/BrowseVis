@@ -1,0 +1,214 @@
+Country Name,continent,year,value
+Algeria,Africa,2018,4.104483
+Angola,Africa,2018,0.7437751
+Benin,Africa,2018,0.45774767
+Botswana,Africa,2018,3.324487
+Burkina Faso,Africa,2018,0.25570858
+Burundi,Africa,2018,0.054395214
+Cameroon,Africa,2018,0.3968279
+Cape Verde,Africa,2018,1.1132917
+Central African Republic,Africa,2018,0.05557588
+Chad,Africa,2018,0.14752606
+Comoros,Africa,2018,0.37039024
+Congo,Africa,2018,1.193601
+Cote d'Ivoire,Africa,2018,0.37922856
+Democratic Republic of Congo,Africa,2018,0.04191342
+Djibouti,Africa,2018,0.43989566
+Egypt,Africa,2018,2.2889705
+Equatorial Guinea,Africa,2018,4.351806
+Eritrea,Africa,2018,0.19297862
+Eswatini,Africa,2018,0.8682516
+Ethiopia,Africa,2018,0.14305523
+Gabon,Africa,2018,2.5147185
+Gambia,Africa,2018,0.27026132
+Ghana,Africa,2018,0.49578497
+Guinea,Africa,2018,0.29675895
+Guinea-Bissau,Africa,2018,0.102933824
+Kenya,Africa,2018,0.3386544
+Lesotho,Africa,2018,0.99167114
+Liberia,Africa,2018,0.123087056
+Libya,Africa,2018,9.146443
+Madagascar,Africa,2018,0.13109523
+Malawi,Africa,2018,0.09121552
+Mali,Africa,2018,0.25429592
+Mauritania,Africa,2018,1.0246092
+Mauritius,Africa,2018,3.4569364
+Morocco,Africa,2018,1.7387096
+Mozambique,Africa,2018,0.24157281
+Namibia,Africa,2018,1.4103903
+Niger,Africa,2018,0.0812783
+Nigeria,Africa,2018,0.52106166
+Rwanda,Africa,2018,0.105146945
+Saint Helena,Africa,2018,1.996005
+Sao Tome and Principe,Africa,2018,0.662385
+Senegal,Africa,2018,0.71195424
+Seychelles,Africa,2018,5.1909294
+Sierra Leone,Africa,2018,0.13725628
+Somalia,Africa,2018,0.066866115
+South Africa,Africa,2018,7.7417293
+South Sudan,Africa,2018,0.17156366
+Sudan,Africa,2018,0.46384075
+Tanzania,Africa,2018,0.24780245
+Togo,Africa,2018,0.2726967
+Tunisia,Africa,2018,2.6451635
+Uganda,Africa,2018,0.1334906
+Zambia,Africa,2018,0.48169613
+Zimbabwe,Africa,2018,0.7455699
+Afghanistan,Asia,2018,0.27737236
+Armenia,Asia,2018,2.000749
+Azerbaijan,Asia,2018,3.4439225
+Bahrain,Asia,2018,21.83343
+Bangladesh,Asia,2018,0.52963835
+Bhutan,Asia,2018,2.213729
+Brunei,Asia,2018,21.335896
+Cambodia,Asia,2018,0.8564005
+China,Asia,2018,7.2915606
+Cyprus,Asia,2018,5.763717
+East Timor,Asia,2018,0.48357552
+Georgia,Asia,2018,2.6057036
+Hong Kong,Asia,2018,5.7015047
+India,Asia,2018,1.8879061
+Indonesia,Asia,2018,2.249951
+Iran,Asia,2018,7.7164273
+Iraq,Asia,2018,4.62321
+Israel,Asia,2018,7.04882
+Japan,Asia,2018,8.971074
+Jordan,Asia,2018,2.429594
+Kazakhstan,Asia,2018,17.407537
+Kuwait,Asia,2018,23.697384
+Kyrgyzstan,Asia,2018,1.7621223
+Laos,Asia,2018,2.873369
+Lebanon,Asia,2018,4.313433
+Macao,Asia,2018,1.8854574
+Malaysia,Asia,2018,7.9805346
+Maldives,Asia,2018,3.6709237
+Mongolia,Asia,2018,14.306628
+Myanmar,Asia,2018,0.65076286
+Nepal,Asia,2018,0.49996966
+North Korea,Asia,2018,2.4144042
+Oman,Asia,2018,15.37186
+Pakistan,Asia,2018,0.8967553
+Palestine,Asia,2018,0.60958487
+Philippines,Asia,2018,1.2776358
+Qatar,Asia,2018,37.166264
+Saudi Arabia,Asia,2018,21.47873
+Singapore,Asia,2018,8.927358
+South Korea,Asia,2018,12.977481
+Sri Lanka,Asia,2018,0.90489626
+Syria,Asia,2018,1.6228212
+Taiwan,Asia,2018,12.010115
+Tajikistan,Asia,2018,0.8682259
+Thailand,Asia,2018,4.039237
+Turkey,Asia,2018,5.020594
+Turkmenistan,Asia,2018,9.210645
+United Arab Emirates,Asia,2018,21.8367
+Uzbekistan,Asia,2018,3.160928
+Vietnam,Asia,2018,2.654567
+Yemen,Asia,2018,0.33750373
+Albania,Europe,2018,1.7949029
+Andorra,Europe,2018,6.6280575
+Austria,Europe,2018,7.5287404
+Belarus,Europe,2018,6.558066
+Belgium,Europe,2018,8.772404
+Bosnia and Herzegovina,Europe,2018,6.5186605
+Bulgaria,Europe,2018,6.192869
+Croatia,Europe,2018,4.396296
+Czechia,Europe,2018,10.0789385
+Denmark,Europe,2018,5.973422
+Estonia,Europe,2018,13.465254
+Faroe Islands,Europe,2018,14.207669
+Finland,Europe,2018,8.291922
+France,Europe,2018,4.93138
+Germany,Europe,2018,9.101415
+Greece,Europe,2018,6.6889496
+Hungary,Europe,2018,5.0505667
+Iceland,Europe,2018,10.387562
+Ireland,Europe,2018,7.9880743
+Italy,Europe,2018,5.790691
+Latvia,Europe,2018,4.0689178
+Liechtenstein,Europe,2018,3.7364836
+Lithuania,Europe,2018,4.7866178
+Luxembourg,Europe,2018,15.714555
+Malta,Europe,2018,3.194038
+Moldova,Europe,2018,1.6967708
+Montenegro,Europe,2018,3.903202
+Netherlands,Europe,2018,9.084534
+North Macedonia,Europe,2018,3.4660208
+Norway,Europe,2018,8.37238
+Poland,Europe,2018,8.779007
+Portugal,Europe,2018,4.972253
+Romania,Europe,2018,4.075668
+Russia,Europe,2018,11.677306
+Serbia,Europe,2018,6.335893
+Slovakia,Europe,2018,6.647537
+Slovenia,Europe,2018,7.03719
+Spain,Europe,2018,5.701944
+Sweden,Europe,2018,4.1134505
+Switzerland,Europe,2018,4.3381386
+Ukraine,Europe,2018,5.1295204
+United Kingdom,Europe,2018,5.6886244
+Anguilla,North America,2018,8.944464
+Antigua and Barbuda,North America,2018,6.768622
+Aruba,North America,2018,8.15775
+Bahamas,North America,2018,6.2509995
+Barbados,North America,2018,5.154179
+Belize,North America,2018,1.7345725
+Bermuda,North America,2018,10.902713
+Bonaire Sint Eustatius and Saba,North America,2018,5.2376113
+British Virgin Islands,North America,2018,4.54276
+Canada,North America,2018,15.420052
+Costa Rica,North America,2018,1.6069579
+Cuba,North America,2018,2.050346
+Curacao,North America,2018,23.80924
+Dominica,North America,2018,2.4177725
+Dominican Republic,North America,2018,2.337508
+El Salvador,North America,2018,1.0373579
+Greenland,North America,2018,9.335829
+Grenada,North America,2018,2.660052
+Guatemala,North America,2018,1.088612
+Haiti,North America,2018,0.31023884
+Honduras,North America,2018,1.0113649
+Jamaica,North America,2018,2.858282
+Mexico,North America,2018,3.760188
+Montserrat,North America,2018,6.379108
+Nicaragua,North America,2018,0.8090502
+Panama,North America,2018,2.1884246
+Saint Kitts and Nevis,North America,2018,5.2974997
+Saint Lucia,North America,2018,2.8768585
+Saint Pierre and Miquelon,North America,2018,9.88267
+Saint Vincent and the Grenadines,North America,2018,2.3044245
+Sint Maarten (Dutch part),North America,2018,17.243004
+Trinidad and Tobago,North America,2018,27.410236
+Turks and Caicos Islands,North America,2018,8.635691
+United States,North America,2018,16.000992
+Australia,Oceania,2018,16.512163
+Cook Islands,Oceania,2018,4.6287675
+Fiji,Oceania,2018,1.6139121
+French Polynesia,Oceania,2018,3.1425579
+Kiribati,Oceania,2018,0.5701696
+Marshall Islands,Oceania,2018,3.2348201
+Micronesia (country),Oceania,2018,1.2999408
+Nauru,Oceania,2018,4.7795463
+New Caledonia,Oceania,2018,20.85342
+New Zealand,Oceania,2018,7.281771
+Niue,Oceania,2018,4.059834
+Palau,Oceania,2018,11.910105
+Papua New Guinea,Oceania,2018,0.8085464
+Samoa,Oceania,2018,1.1295841
+Solomon Islands,Oceania,2018,0.4133638
+Tonga,Oceania,2018,1.2492092
+Tuvalu,Oceania,2018,1.0201392
+Vanuatu,Oceania,2018,0.6165042
+Wallis and Futuna,Oceania,2018,2.1685972
+Argentina,South America,2018,4.0865293
+Bolivia,South America,2018,1.9558697
+Brazil,South America,2018,2.3123908
+Chile,South America,2018,4.469476
+Colombia,South America,2018,1.8523545
+Ecuador,South America,2018,2.2552624
+Guyana,South America,2018,2.9300408
+Paraguay,South America,2018,1.3230258
+Peru,South America,2018,1.7560439
+Suriname,South America,2018,3.4912922
+Uruguay,South America,2018,1.9355792
+Venezuela,South America,2018,3.7319212
